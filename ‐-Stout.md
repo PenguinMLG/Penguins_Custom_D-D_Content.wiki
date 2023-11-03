@@ -96,7 +96,6 @@ _Being the first of the Stouts to be born into this world, Stone Stouts are the 
 * **Motherly Instincts.** When an ally you can see within 60 feet of you is reduced to 0 hit points, until the end of your next turn, Your movement speed is doubled and you have resistance to damage from opportunity attacks.
 * **Cornered Ferocity.** When you are flanked, you have advantage on attacks against all creatures within 5 feet of you and you have resistance to bludgeoning, piercing, and slashing damage. This effect also triggers if you current hit points are equal to or less than your level.
 * **Bioluminescence.** You can cast the Light spell, targeting one of your body parts rather than something you touch or hold. Additionally, as an action, you can expend a hit die to cast Color Spray without expending a spell slot and without components. Constitution is your spell casting modifier for these spells.
-* **Low-Light Vision.** You can see in dim light within 60 feet of you as if it were bright light.
 * **Carrion Consumer.** You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage.
 * **Water Aptitude.** You can hold your breath for up to 15 minutes, and you have a swim speed equal to your land speed.
 * **Climber.** You have proficiency in the Athletics skill. Additionally, you have a climbing speed equal to your land speed and have resistance to damage taken from falling.
