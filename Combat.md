@@ -4,4 +4,4 @@
 
 ### Lingering Wounds
 
-### [Weapons](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Weapons)
+### [Weapons](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/%E2%80%90-Weapons)
