@@ -1,6 +1,5 @@
 * [Back to Combat](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
-
-#Buffs and Nerfs
+# Buffs and Nerfs
 ## Ranged
 you no longer add your ability modifier to the damage rolls of ranged attacks with ranged weapons.
 
