@@ -4,7 +4,7 @@
 lorem ipsum
 
 ***
-## [Alph](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/_Alph)
+## [Alph](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/%E2%80%90-Alph)
 
 _Someone with wings sprouting from their back and eyes that can see far into the horizon, another covered in fur and bearing mighty claws, yet one more with gills on their cheeks and fins out their back and arms. As diverse as the entire animal kingdom, because they themselves are the result of it, these people who couldn't look more different from one another are all Alphs. People of the Greenmother. Granted sapience and later humanoid form, Alphs increase their numbers by offering beasts the chance to become something greater._
  
