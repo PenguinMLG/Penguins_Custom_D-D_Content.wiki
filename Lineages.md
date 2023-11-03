@@ -1,4 +1,5 @@
-# Lineages of the World 
+# **Lineages of the World**
+### and their traits
 
 ***
 Alph
