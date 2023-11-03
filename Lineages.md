@@ -1,14 +1,28 @@
-# **Lineages of the World** # and their traits
+# **Lineages of the World** 
+
+lorem ipsum
 
 ***
-Alph
+**Alph** 
+
+lorem ipsum
 ***
-Human
+**Human** 
+
+lorem ipsum
 ***
-Manngeier
+**Manngeier** 
+
+lorem ipsum
 ***
-Minos
+**Minos** 
+
+lorem ipsum
 ***
-Stout
+**Stout** 
+
+lorem ipsum
 ***
-Wyrmian
+**Wyrmian** 
+
+lorem ipsum
