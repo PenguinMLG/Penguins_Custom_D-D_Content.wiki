@@ -29,7 +29,7 @@
 ## Clay
 _Clay Stouts are an oddity amongst their kind. Unlike most other Stouts whom are set in size after their_ carvening _is complete, Clay Stouts can change their size to suit their situations, so long as they have access to material to grow or a space to shed into to shrink. When they are able, Clay Stouts change their size and shape as often as other peoples change clothes, Never fully comfortable with their current form._
 
-**Scalability.** So long as you there is an unoccupied space within 5 feet of you, you may shed some of your body over the course of an hour, decreasing your size from medium to small. Additionally, So long as you have direct access to raw Clay, you can add some to your body over the course of an hour, increasing your size from small to medium. Finally, you can change your shape over the course of an hour to resemble another humanoid creature of the same size that you have recently seen. You become a perfect physical recreation of the creature, though your statistics, voice, and clothing don't change.
+**Malleable.** So long as you there is an unoccupied space within 5 feet of you, you may shed some of your body over the course of an hour, decreasing your size from medium to small. Additionally, So long as you have direct access to raw Clay, you can add some to your body over the course of an hour, increasing your size from small to medium. Finally, you can change your shape over the course of an hour to resemble another humanoid creature of the same size that you have recently seen. You become a perfect physical recreation of the creature, though your statistics, voice, and clothing don't change.
  
 **Clay Toughness.** Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.
  
