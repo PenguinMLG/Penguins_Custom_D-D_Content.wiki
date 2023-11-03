@@ -14,4 +14,4 @@
  
 **Grim Flight.** Thanks to your wings, you have a flying speed equal to your land speed. You can't use this flying speed if you're wearing medium or heavy armor (other than a shield), if you're encumbered, or if you have a creature or structure within 5 feet of you. While you are aloft, you have advantage on intimidation skill checks.
  
-**Languages.** You can speak _Geiergesprach_ and one extra language of your choice. _Geiergesprach_ does not possess a written form, but a Manngeier can learn to read and write at the same time it learns another language, if it so choses. Geiergersparach is an aggressive, grim sounding language, and many Manngeiers speak other languages in the same way.
+**Languages.** You can speak _Geiergesprach_ and one extra language of your choice. _Geiergesprach_ does not possess a written form, but a Manngeier can learn to read and write at the same time it learns another language, if it so choses. _Geiergersparach_ is an aggressive, monotone, and grim sounding language. Many Manngeiers speak other languages in the same way.
