@@ -33,7 +33,7 @@ _Stocky and Sturdy, Stouts are a people made of and for crastsmanship. Every Sto
  
 _What would be considered the Dwarves of this world, Stouts - unlike their literary cousins - are cheerful and optimistic and a good touch more accepting of others, and also lack genders entirely due to the nature by which they reproduce. They are similar to their source in the fact that they still possess conservative values such as belief in a monarchy, strongly defending their borders, honoring their ancestors, and taking immense pride in their heritage._
 ***
-## Wyrmian
+## [Wyrmian](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/%E2%80%90-Wyrmian)
 
 _Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the worship of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled._
 
