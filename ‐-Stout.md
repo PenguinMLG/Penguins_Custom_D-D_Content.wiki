@@ -45,9 +45,9 @@ _The objectively most impressive of the Stouts, Gem Stouts possess great people 
  
 **Tool Proficiency.** You gain proficiency with Jeweler's tools.
 ## Glass
-_Considered by many to be the most fragile of the Stouts, Glass Stouts certanly fit the bill. But that's not to say that they're delicate. Glass Stouts possess left-over magic from the ritual that brings Stouts into being, and it is naturally channeled to protect the Glass Stouts from external magics and empower their own magic._
+_Considered by many to be the most fragile of the Stouts, Glass Stouts certainly fit the bill. But that's not to say that they're delicate. Glass is a natural and strong conductor of magic, and thus amongst Stouts, Glass Stouts are the best protected against - and the most adept wielders of - magic._
 
-**Shatter-Prone.** The material out of which you were made is prone to shattering, something you hope to never experience. You are vunerable to damage taken from falling.
+**Shatter-Prone.** The material out of which you were made is prone to shattering, something you hope to never experience. You are venerable to damage taken from falling.
  
 **Magic Resistance.** You have advantage on saving throws against spells and other magical effects.
  
