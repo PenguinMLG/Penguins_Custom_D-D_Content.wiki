@@ -1,6 +1,6 @@
 **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1.
  
-**Age.** Minotaurs mature and age at about the same rate as humans did.
+**Age.** Minos' mature and age at about the same rate as humans did.
  
 **Creature Type.** You are a Humanoid with a sub-type of Minos.
  
@@ -12,7 +12,7 @@
  
 **Goring Rush.** Immediately after you take the Dash action on your turn and move at least 20 feet, you can make one melee attack with your Horns as a bonus action. If the attack hits, you may knock the target prone so long as it is no more than one size larger than you.
  
-**Loremaster.** You have proficency in the History skill and with Caligrapher's Tools. Additonally, You can accurately recall anything you've heard or read in the last week (this recollection is not accurate enough to remember spells or magically granted skill proficencies), are immune to the effects of the Modify Memory spell, and cannot be magically made to forget things.
+**Loremaster.** You have proficiency in the History skill and with Calligrapher's Tools. Additionally, You can accurately recall anything you've heard or read in the last week (this recollection is not accurate enough to remember spells or magically granted skill proficiencies), are immune to the effects of the Modify Memory spell, and cannot be magically made to forget things.
  
 **Powerful Build.** You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
  
