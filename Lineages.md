@@ -37,4 +37,4 @@ _What would be considered the Dwarves of this world, Stouts - unlike their liter
 
 _Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the worship of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled.
 
-[second paragraph about Wyrmians goes here]_
+(second paragraph about Wyrmians goes here)_
