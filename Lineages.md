@@ -15,19 +15,19 @@ _Long thought extinct, humans continue to survive against all odds, or in spite 
 
 In other settings, humans are marked by being the default option, and often sets itself apart by being the race that mixes with other races to create half-bloods. This setting makes them one of the exotic choices for a character and set them apart by highlighting the determination to never give up that burns in all humans, even us, if dimly._
 ***
-## Manngeier
+## [Manngeier](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/%E2%80%90-Manngeier)
 
 _Covered in shiny black feathers the color of oil, possessing a hooked beak and bright pink sclera, bearing a set of grand and terrible wings on their back, and brandishing three-fingered hands ending in talons, the Manngeier's meanacing appearance causes fear in most creatures with functioning eyes. Sometimes refered to as "foul guardians" they serve as extremely effective protectors of heros and similarly important peoples._
  
 _Manngeiers are born of a child's fear of the dark, and exist to torment future legendary figures and stop them from achieving their destinies. However, due to the intervention of the trickester god L'mau, the goals of their progenitor god, Nachtpirscher, were subverted, and their intentions twisted into the inverse. Manngeiers, instead of wanting to torment and consume their host, now wish for their host to be safe and healthy._
 ***
-## Minos
+## [Minos](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/%E2%80%90-Minos)
 
 _Hulking behemoths of muscle, fur, and horns, one would not be faulted for thinking these folk to be dangerous beasts to be feared, but under the layers of strength and shag and keratin is the soul of an artist and storyteller. Literally written into being by their tribemates, Minos' are destined to travel out into the world, and record the story of their life, before returning to their ancesteral home to pass on and leave a story for their progeny._
  
 _As such, a Minos' most prized possession is their storybook, which contains a recollection of their life so far. Each Minos' soul is actually contained in their storybook, and as such that loose their book are often wracked with guilt and sorrow, dying not long after if their book is not found or restored. For this reason, a Minos will guard it's storybook with it's life, and for someone to be trusted with the responsibility of safeguarding a storybook for a Minos is the same to them as literally placing their life in that person's care._
 ***
-## Stout
+## [Stout](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/%E2%80%90-Stout)
 
 _Stocky and Sturdy, Stouts are a people made of and for crastsmanship. Every Stout alive was crafted through the combined efforts of multiple other Stouts, and have traits that reflect the material they're made of. The magic that animates them allows them to recover from injury the same way other creatures do, baring a few exceptions. This results in a people who are living, breathing works of art._
  
