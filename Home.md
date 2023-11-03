@@ -1,4 +1,4 @@
-Welcome to the Penguins_Custom_D&D_Content wiki!
+Welcome to Penguin's custom D&D content wiki!
 
 Class Changes (Nothing here yet)
 
