@@ -1,9 +1,12 @@
 * [Back to Combat](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
 # Buffs and Nerfs
 ## Melee
-* the sickle does 1d6 of damage rather than 1d4.
+* The Light Hammer now does 1d6 damage rather than 1d4.
+* The Sickle now does 1d6 damage rather than 1d4.
 ## Ranged
+* The Heavy Crossbow now does 2d4 damage rather than 1d10.
 * You no longer add your ability modifier to the damage rolls of ranged attacks with ranged weapons.
+* You no longer have disadvantage on ranged weapon attacks from enemies being within 5 feet of you, so long as you are targeting an enemy within 5 feet of you.
 
 # Attributes
 ## Finesse
