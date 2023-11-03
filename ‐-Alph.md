@@ -16,7 +16,7 @@
 
 **Languages.** You can speak, read, and write Druidic and one other common language of your choice. Being the language of the peoples that first originated the Alphs, Their language is still spoken as the primary one amongst their people. Alphs view each Druid they meet as a friend, unless they are given an extremely compelling reason not to.
 
-### **Greater Alph Trait.** 
+### Greater Alph Trait 
 Alphs are awakened beasts given human form. While they resemble common bipedal folk, they always bear the qualities of their original species. Pick one of the following options as your greater trait, or work with you GM to create one. A custom option should be no stronger than the ones presented here.
 * **Flight.** You have a pair of wings that sprout from your back, legs, hips, or another body part of your choice. You gain a flying speed equal to your land speed. You cannot use this flying speed if you're wearing medium or heavy armor (other than a shield) or if you're encumbered.
 * **Shell.** You have some form of shell, carapace, exoskeleton or other external plating. You gain a +1 bonus to AC. While not wearing armor, this bonus increases to a +2.
@@ -25,7 +25,7 @@ Alphs are awakened beasts given human form. While they resemble common bipedal f
 * **Burrower.** Your arms and legs still bear claws that assist with digging. You can make a Claw attack with a free hand, which is a melee weapon attack with which you are proficent. It deals 1d4+Str slashing damage on a hit. When you make an attack with your Claw, you can make another attack with your claw as a bonus action if your other hand is free. Additionally, while not in combat, you have a burrow speed of 5 feet. This speed can only be used on materials softer than stone and only if your land speed is greater than 0.
 * **Pack Tactics.** You were once part of a tribe of hunting animals, that training still lives within you. You may give yourself advantage on an attack roll against a creature if at least one of your allies is within 5 feet of the creature and the ally isn't incapacitated. Once you give yourself advantage this way, you cannot do so again until your next turn.
 
-### **Lesser Alph Traits.** 
+### Lesser Alph Traits
 Pick two of the following options as your lesser traits, or work with you GM to create some. A custom option should be no stronger than the ones presented here.
 * **Skittish.** You are particularly anxious and cautious. You can add your proficency bonus to your initiative rolls. Additionally, you cannot be suprised while you are consious.
 * **Beastial Senses.** Your senses are extraordinarily honed. You have proficency in the Perception skill, and you have advantage on perception checks that rely on sound or smell.
