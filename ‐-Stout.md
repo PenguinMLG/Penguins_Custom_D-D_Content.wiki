@@ -101,3 +101,5 @@ _Being the most common of the Stouts, Stone Stouts are the 'older brothers and s
 * **Climber.** You have proficiency in the Athletics skill. Additionally, you have a climbing speed equal to your land speed and have resistance to damage taken from falling.
 
 **Float.** The Dense trait does not prevent you from having a swim speed. Additionally, while partially or fully submerged in water or a similar liquid and carrying less than your drag weight, you may spend a bonus action to rise to the surface of the liquid at a rate of 60 feet per round, not sinking until the start of your next turn.
+
+**Tool Proficiency.** You gain proficiency with woodcarver's tools.
