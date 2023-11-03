@@ -26,16 +26,16 @@
 **Languages.** You can speak, read, and write two common languages of your choice. Most Stouts can at least speak _Cruish_, and many also speak either _Frosnat_ or _Sapalan_, but you are not required to chose any of them for either of your languages.
 
 # Sub-Lineages
-## Ceramic
-_Strengthened by the hardness of their material, and protected from it's brittleness by the magic that animates them, Ceramic Stouts are easily the most resilient amongst their kind. They often work through storms and are not easily dissuaded from doing things by perceived danger, due to the protection that their material has given them throughout their lives._
+## Clay
+_Clay Stouts are an oddity amongst their kind. Unlike most other Stouts whom are set in size after their_ carvening _is complete, Clay Stouts can change their size to suit their situations, so long as they have access to material to grow or a space to shed into to shrink. When they are able, Clay Stouts change their size and shape as often as other peoples change clothes, Never fully comfortable with their current form._
 
-**Wear Resistance.** You have resistance to piercing damage and fire damage.
+**Scalability.** So long as you there is an unoccupied space within 5 feet of you, you may shed some of your body over the course of an hour, decreasing your size from medium to small. Additionally, So long as you have direct access to raw Clay, you can add some to your body over the course of an hour, increasing your size from small to medium. Finally, you can change your shape over the course of an hour to resemble another humanoid creature of the same size that you have recently seen. You become a perfect physical recreation of the creature, though your statistics, voice, and clothing don't change.
  
-**Ceramic Toughness.** Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.
+**Clay Toughness.** Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.
  
 **Tool Proficiency.** You gain proficiency with Potter's tools.
 ## Gem
-_The objectively most impressive of the Stouts, Gem Stouts possess great people skills and get along well with just about everyone, so long as they don't want to shatter the Stout into a bunch of pieces for the valuable gems they're made of. Gem Stouts have a difficult call to make when adventuring. They can willingly shatter parts of themselves in order to pay costly spell components, including ones that save lives, but will never regain that piece of themselves. It's a hard choice to make._
+_The objectively most impressive of the Stouts, Gem Stouts possess great people skills and get along well with just about everyone that doesn't want to shatter them. Gem Stouts have a difficult call to make when adventuring. They can willingly shatter parts of themselves in order to pay the costly gem components for spells, including ones that save lives, but will never regain that piece of themselves. It's a hard choice to make and Gem Stouts often suffer with survivors guilt because of it._
 
 **Awe-Inspiring.** You have proficiency with one of the following skills: Deception, Intimidation. Persuasion, or Performance.
  
@@ -45,9 +45,9 @@ _The objectively most impressive of the Stouts, Gem Stouts possess great people 
  
 **Tool Proficiency.** You gain proficiency with Jeweler's tools.
 ## Glass
-_Considered by many to be the most fragile of the Stouts, Glass Stouts certainly fit the bill. But that's not to say that they're delicate. Glass is a natural and strong conductor of magic, and thus amongst Stouts, Glass Stouts are the best protected against - and the most adept wielders of - magic._
+_Considered by many to be the most fragile of the Stouts, Glass Stouts certainly fit the bill. But that's not to say that they're delicate. Glass is a natural and strong conductor of magic, and thus amongst Stouts, Glass Stouts are the best protected against - and the most adept wielders of - magic. They are still prone to shattering if they take too much force from a fall, and thus have a crippling fear of heights_
 
-**Shatter-Prone.** The material out of which you were made is prone to shattering, something you hope to never experience. You are venerable to damage taken from falling.
+**Shatter-Prone.** The material out of which you were made is prone to shattering, something you hope to never experience. You are venerable damage taken from falling.
  
 **Magic Resistance.** You have advantage on saving throws against spells and other magical effects.
  
@@ -55,9 +55,9 @@ _Considered by many to be the most fragile of the Stouts, Glass Stouts certainly
  
 **Tool Proficiency.** You gain proficiency with Glassblower's tools.
 ## Loom
-_One of the stranger Stouts, Loom Stouts are known for their dexterious capabilities and grip like iron. They are often viewed by outsiders as the dishonorable among Stouts, but Loom Stouts can use their many skills and abilities for more than just crime, and make for great bouncers, explorers, and searchers and rescuers._
+_One of the stranger Stouts, Loom Stouts are known for their dexterous capabilities and grip like iron. They are often viewed by outsiders as the dishonorable among Stouts, but Loom Stouts can use their many skills and abilities for more than just crime, and make for great bouncers, explorers, and searchers and rescuers. They are quite opposite to Wood Stouts, not being able to fully relax unless wedged into a crevasse or bundled up tightly in a chest or barrel._
 
-**Smothering grasp.** You have advantage on skill checks made to innitiate and maintain a grapple, as well as with skill checks made to escape a grapple. As a bonus action, while grappling a creature, you may choose to smother it for the duration of the grapple or until you spend a bonus action to end the smother. While smothered, that creature is unable to fulfill the verbal requirements of spells, and cannot speak.
+**Smothering grasp.** You have advantage on skill checks made to initiate and maintain a grapple, as well as with skill checks made to escape a grapple. As a bonus action, while grappling a creature, you may choose to smother it for the duration of the grapple or until you spend a bonus action to end the smother. While smothered, that creature is unable to fulfill the verbal requirements of spells, and cannot speak.
  
 **Sneaky.** You have proficiency in the Stealth skill.
  
@@ -65,7 +65,7 @@ _One of the stranger Stouts, Loom Stouts are known for their dexterious capabili
  
 **Tool Proficiency.** You gain proficiency with Weaver's tools.
 ## Metal
-_The most determined of the Stouts, Metal Stouts are constantly in pursuit of the glory that can only be earned in battle. Literally forged to excel with their weapon of choice and being able to take a beating, Metal Stouts are among the most fearsome warriors in the world... With a key flaw that keeps their power in check; A severe fear of all water._
+_The most determined of the Stouts, Metal Stouts are constantly in pursuit of the glory that can only be earned in battle. Literally forged to excel with their weapon of choice and being able to take a beating, Metal Stouts are among the most fearsome warriors in the world... With a key flaw that keeps their power in check; Severe hydrophobia._
 
 **Rust-Prone.** The magic that animates you makes you prone to rust, and for anyone that asks, you can confidently say it's an incredibly uncomfortable and horrifying experience. For every hour you spend directly exposed to wet conditions, such as in an ocean, river, rain, or other similar conditions, you suffer one level of exhaustion.
  
@@ -73,7 +73,7 @@ _The most determined of the Stouts, Metal Stouts are constantly in pursuit of th
  
 **Tool Proficiency.** You gain proficiency with smith's tools.
 ## Stone
-_Being the first of the Stouts to be born into this world, Stone Stouts are the 'older brothers' of their people, often taking up protector roles and being the most likely to jump to a friend's defense, whether from physical attack or verbal. They are also the most enamored by the legends of the Fortunate Seven, drawing even greater power from the stories._
+_Being the most common of the Stouts, Stone Stouts are the 'older brothers and sisters' of their people, often taking up protector roles and being the most likely to jump to a friend's defense, whether from physical attack or verbal. They are also the most enamored by the legends of the Fortunate Seven, drawing even greater power from the stories. They often feel directly responsible for other's wellbeing, preferring to suffer greatly themselves rather than see those they care about suffering instead._
 
 **Fortune's strike.** Whenever you make a weapon attack roll, if the result on the die is a 7, you score a critical hit.
  
@@ -83,7 +83,7 @@ _Being the first of the Stouts to be born into this world, Stone Stouts are the 
  
 **Tool Proficiency.** You gain proficiency with mason's tools.
 ## Wood
-**Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the sound of water in a creek, and the smell of nature. They are easily the lightest of step amongst their people. Of their kind, Wood Stouts get along with the Alphs best.**
+**Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the sound of water in a creek, and the smell of nature. They are easily the lightest of step amongst their people. Of their kind, Wood Stouts get along with the Alphs best. Wood Stouts long for sunshine, and thus hate small, enclosed spaces.**
 
 **Land Speed.** You can move 30 feet at haste while grounded, instead of the regular 25 feet for Stouts.
 
@@ -96,7 +96,7 @@ _Being the first of the Stouts to be born into this world, Stone Stouts are the 
 * **Motherly Instincts.** When an ally you can see within 60 feet of you is reduced to 0 hit points, until the end of your next turn, Your movement speed is doubled and you have resistance to damage from opportunity attacks.
 * **Cornered Ferocity.** When you are flanked, you have advantage on attacks against all creatures within 5 feet of you and you have resistance to bludgeoning, piercing, and slashing damage. This effect also triggers if you current hit points are equal to or less than your level.
 * **Bioluminescence.** You can cast the Light spell, targeting one of your body parts rather than something you touch or hold. The spell ends if you cast it again. Additionally, as an action, you can expend a hit die to cast Color Spray without expending a spell slot and without components. Constitution is your spell casting modifier for these spells.
-* **Carrion Consumer.** You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage.
+* **Carrion Consumer.** You are immune to disease.
 * **Water Aptitude.** You can hold your breath for up to 15 minutes, and you have a swim speed equal to your land speed.
 * **Climber.** You have proficiency in the Athletics skill. Additionally, you have a climbing speed equal to your land speed and have resistance to damage taken from falling.
 
