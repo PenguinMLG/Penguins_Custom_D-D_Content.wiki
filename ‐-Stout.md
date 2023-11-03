@@ -83,7 +83,7 @@ _Being the most common of the Stouts, Stone Stouts are the 'older brothers and s
  
 **Tool Proficiency.** You gain proficiency with mason's tools.
 ## Wood
-**Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the sound of water in a creek, and the smell of nature. They are easily the lightest of step amongst their people. Of their kind, Wood Stouts get along with the Alphs best. Wood Stouts long for sunshine, and thus hate small, enclosed spaces.**
+**Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the sound of water in a creek, and the smell of nature. They are easily the lightest of step amongst their people. Of their kind, Wood Stouts get along with the Alphs best. Wood Stouts long for sunshine and open skies, and thus hate small, enclosed spaces.**
 
 **Land Speed.** You can move 30 feet at haste while grounded, instead of the regular 25 feet for Stouts.
 
