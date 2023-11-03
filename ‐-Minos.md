@@ -12,8 +12,6 @@
  
 **Goring Rush.** Immediately after you take the Dash action on your turn and move at least 20 feet, you can make one melee attack with your Horns as a bonus action. If the attack hits, you may knock the target prone so long as it is no more than one size larger than you.
  
-**Hammering Horns.** Immediately after you hit a creature with a melee attack as part of the Attack action on your turn, you can use a bonus action to attempt to push that target with your horns. The target must be within 5 feet of you and no more than one size larger than you. Unless it succeeds on a Strength saving throw against a DC equal to 8 + your proficiency bonus + your Strength modifier, you push it up to 10 feet away from you.
- 
 **Loremaster.** You have proficency in the History skill and with Caligrapher's Tools. Additonally, You can accurately recall anything you've heard or read in the last week (this recollection is not accurate enough to remember spells or magically granted skill proficencies), are immune to the effects of the Modify Memory spell, and cannot be magically made to forget things.
  
 **Powerful Build.** You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
