@@ -3,7 +3,7 @@
 lorem ipsum
 
 ***
-**[Alph](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/_Alph)**
+### [Alph](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/_Alph)
 
 lorem ipsum
 ***
