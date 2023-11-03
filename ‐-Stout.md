@@ -87,7 +87,7 @@ _Being the most common of the Stouts, Stone Stouts are the 'older brothers and s
 
 **Land Speed.** You can move 30 feet at haste while grounded, instead of the regular 25 feet for Stouts.
 
-**Draw From Nature** Pick a Lesser Alph Trait from the listed options.
+**Draw From Nature.** Pick a Lesser Alph Trait from the listed options.
 * **Skittish.** You can add your proficiency bonus to your initiative rolls. Additionally, you cannot be surprised while you are conscious.
 * **Beastial Senses.** You have proficiency in the Perception skill, and you have advantage on perception checks that rely on sound or smell.
 * **Ambush Predator.** You have proficiency in the Stealth skill, and you can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, dim light, and other natural phenomena.
