@@ -12,10 +12,6 @@ Whenever a PC rolls a critical hit or kills a creature of suitable challenge (Gm
 * Rage
 ### Bard
 * Bardic Inspiration
-### Cleric
-* Channel Divinity
-### Druid
-* Wild Shape
 ### Fighter
 * Second Wind
 * Superiority Die
@@ -24,7 +20,5 @@ Whenever a PC rolls a critical hit or kills a creature of suitable challenge (Gm
 * Psionic Energy Die
 ### Monk
 * Ki
-### Paladin
-* Channel Divinity
 ### Ranger
 * Favored Foe
