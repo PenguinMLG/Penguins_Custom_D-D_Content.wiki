@@ -28,7 +28,7 @@ _Small in stature, but great in hunger, Gyremaws are voracious eaters that once 
 
 **Size.** Gyremaws are small forms with massive appetites, between 2-and-a-half and 3 feet tall. Your size is small.
  
-**Bite.** You can make a Bite attack, which is a melee weapon attack with which you are proficient. It deals 1d6+Str piercing damage on a hit. Once on each of your turns when you attack with a bite using the Attack action, you can make one additional bite attack as part of the same action. You do not need a free hand to make this attack.
+**Bite.** You can make a Bite attack, which is a melee weapon attack with which you are proficient. It deals 1d4+Str piercing damage on a hit. Once on each of your turns when you attack with a bite using the Attack action, you can make one additional bite attack as part of the same action. You do not need a free hand to make this attack.
 ## Iridescent
 _Once walking silhouettes of light, Iridecents are now comparatively shadows of their former selves. Once able to fire beams of radiant destruction with complete disregard, now that they bear halos around their chest, Iridecents must burn their own life energy to use the same power they once wielded so nonchalantly. Now known for their stiff posture, gloomy disposition, but absolute confidence in their friends, Iridecents are the ones that cheer the loudest for anyone but themselves._
 
