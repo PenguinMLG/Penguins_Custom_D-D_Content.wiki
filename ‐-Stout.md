@@ -65,7 +65,7 @@ _One of the stranger Stouts, Loom Stouts are known for their dexterious capabili
  
 **Tool Proficiency.** You gain proficiency with Weaver's tools.
 ## Metal
-_The most determined of the Stouts, Metal Stouts aserve key roles as protectors like Stone Stouts, however, unlike Stone Stouts who defend, Metal Stouts are all about attacking. Literally forged to excel with their weapon of choice and being able to take a beating, Metal Stouts are among the most fearsome warriors in the world... With a key flaw that keeps their power in check; A severe fear of all water._
+_The most determined of the Stouts, Metal Stouts are constantly in pursuit of the glory that can only be earned in battle. Literally forged to excel with their weapon of choice and being able to take a beating, Metal Stouts are among the most fearsome warriors in the world... With a key flaw that keeps their power in check; A severe fear of all water._
 
 **Rust-Prone.** The magic that animates you makes you prone to rust, and for anyone that asks, you can confidently say it's an incredibly uncomfortable and horrifying experience. For every hour you spend directly exposed to wet conditions, such as in an ocean, river, rain, or other similar conditions, you suffer one level of exhaustion.
  
@@ -83,7 +83,7 @@ _Being the first of the Stouts to be born into this world, Stone Stouts are the 
  
 **Tool Proficiency.** You gain proficiency with mason's tools.
 ## Wood
-**Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the sound of water in a creek, and the smell of nature. They are easily the lightest of step amongst their people, and thus the magic that allows Stouts to move actually makes them as fast as most other peoples. Of their kind, Wood Stouts get along with the Alphs best.**
+**Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the sound of water in a creek, and the smell of nature. They are easily the lightest of step amongst their people. Of their kind, Wood Stouts get along with the Alphs best.**
 
 **Land Speed.** You can move 30 feet at haste while grounded, instead of the regular 25 feet for Stouts.
 
