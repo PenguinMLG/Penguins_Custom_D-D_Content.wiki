@@ -9,28 +9,28 @@ _Someone with wings sprouting from their back and eyse that can see far into the
  
 _Clearly inspired by Elves, Alphs also share a love of nature and a propensity for veganism, but are much more diverse in their shape and beliefs. Alphs are much more of a wandering people, not conglomerated like the Stouts but rather spread out and part of the wider world. Though they still have genders, Alphs lose the ability to conventionally reproduce with their transformation into humanoids, and thus when an Alph wants to bring another into being, they must conduct a multi-year ritual of teaching a wild animal how to be an Alph and then granting them a humanoid form._
 ***
-**Human** 
+## Human
 
 _Long thought extinct, Humans continue to survive against all odds, or in spite of them, perhaps. Marked by their ability to adapt an environment to themselves rather than themselves to the environment, for their (comparatively) high rate of reproduction, and backed by a determination to live no matter what, Humans will likely continue to live on long after all other sapient beings think them gone._
 ***
-**Manngeier** 
+## Manngeier
 
 _Covered in shiny black feathers the color of oil, possessing a hooked beak and bright pink sclera, bearing a set of grand and terrible wings on their back, and brandishing three-fingered hands ending in talons, the Manngeier's meanacing appearance causes fear in most creatures with functioning eyes. Sometimes refered to as "foul guardians" they serve as extremely effective protectors of heros and similarly important peoples._
  
 _Manngeiers are born of a child's fear of the dark, and exist to torment future legendary figures and stop them from achieving their destinies. However, due to the intervention of the trickester god L'mau, the goals of their progenitor god, Nachtpirscher, were subverted, and their intentions twisted into the inverse. Manngeiers, instead of wanting to torment and consume their host, now wish for their host to be safe and healthy._
 ***
-**Minos** 
+## Minos
 
 _Hulking behemoths of muscle, fur, and horns, one would not be faulted for thinking these folk to be dangerous beasts to be feared, but under the layers of strength and shag and keratin is the soul of an artist and storyteller. Literally written into being by their tribemates, Minos' are destined to travel out into the world, and record the story of their life, before returning to their ancesteral home to pass on and leave a story for their progeny._
  
 _As such, a Minos' most prized possession is their storybook, which contains a recollection of their life so far. Each Minos' soul is actually contained in their storybook, and as such that loose their book are often wracked with guilt and sorrow, dying not long after if their book is not found or restored. For this reason, a Minos will guard it's storybook with it's life, and for someone to be trusted with the responsibility of safeguarding a storybook for a Minos is the same to them as literally placing their life in that person's care._
 ***
-**Stout** 
+## Stout
 
 _Stocky and Sturdy, Stouts are a people made of and for crastsmanship. Every Stout alive was crafted through the combined efforts of multiple other Stouts, and have traits that reflect the material they're made of. The magic that animates them allows them to recover from injury the same way other creatures do, baring a few exceptions. This results in a people who are living, breathing works of art._
  
 _What would be considered the Dwarves of this world, Stouts - unlike their literary cousins - are cheerful and optimistic and a good touch more accepting of others, and also lack genders entirely due to the nature by which they reproduce. They are similar to their source in the fact that they still possess conservative values such as belief in a monarchy, strongly defending their borders, honoring their ancestors, and taking immense pride in their heritage._
 ***
-**Wyrmian** 
+## Wyrmian
 
 _Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the worship of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled._
