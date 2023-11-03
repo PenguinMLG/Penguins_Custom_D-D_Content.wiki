@@ -46,4 +46,4 @@ _Once able to fire off multiple spines with the accuracy of a lifelong archer, a
 
 **Size.** Spinetails are a little short at 4 to 5 feet tall, but have long, spike tipped tails that, if measured from head to tail-tip, makes them just as long as Grandcrowns.
  
-**Spine Spear.** You can make a Spine Spear attack, which is a ranged weapon attack with which you are proficient. It has a range of 15 feet and no long range, and deals 1d6+Dex piercing damage on a hit. The first time this attack misses each turn, you may immediately make another Spine Spear attack against the same target. You do not need a free hand to make this attack.
+**Spine Spear.** You can make a Spine Spear attack, which is a ranged weapon attack with which you are proficient. It has a range of 15 feet and no long range, and deals 1d6+Dex piercing damage on a hit. You may make an Attack of Opportunity with this weapon against a creature that moves out of this weapon's range. The first time this attack misses each turn, you may immediately make another Spine Spear attack against the same target. You do not need a free hand to make this attack.
