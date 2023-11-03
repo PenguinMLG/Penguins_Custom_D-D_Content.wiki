@@ -13,7 +13,7 @@
 
 **Awakened Mind.** You have advantage on saving throws against being charmed, and magic can't put you to sleep.
 
-**Meditate.** Alphs do not intentionally sleep. Instead they meditate in a way that keeps them semi-lucid for 4 hours out of each day. While Meditating, an Alph is able to respond to questions in a limited manner and can pull themselves to full lucidity in a moment's notice if danger is made readily apparent. After resting in this way, you gain the same benefit a human would from 8 hours of sleep.
+**Meditate.** Alphs do not intentionally sleep. Instead they meditate in a way that keeps them semi-lucid for 4 hours out of each day. While Meditating, an Alph is able to respond to questions in a limited manner and can pull themselves to full lucidity in a moment's notice if danger is made readily apparent. After resting in this way, you gain the same benefit other humanoids would from 8 hours of sleep.
 
 **Diet.** Alphs, being what they are, mostly find the idea of eating other creatures to be quite distasteful, since their friends and family could all have originated from any of the many wild animals in nature. Many Alphs are vegan, and almost all are vegetarian. Those whom still partake in meat are often looked upon as immature and unable to let go of their past lifestyle, but are not hated for it.
 
