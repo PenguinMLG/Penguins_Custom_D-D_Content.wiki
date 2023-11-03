@@ -1,3 +1,4 @@
+# Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
  
 **Age.** A Manngeier's life force is irreversibly bound to their host's; they age at the same rate as their host, and when their host dies, the Manngeier will also die a year and one day after.
