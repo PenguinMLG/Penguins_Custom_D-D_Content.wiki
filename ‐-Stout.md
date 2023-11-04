@@ -20,8 +20,6 @@
  
 **Fortune's seven.** Stout culture honors the Fortunate Seven, heroic Stouts of legend. That honor empowers all Stouts, including you. When you make a weapon attack roll, if the result on the die is a 7, the attack hits, even if the resulting total does not usually beat the target's armor class.
  
-**Inveterate.** Your are not Encumbered when you carry weight greater than 5 times your strength score (you are still Heavily Encumbered when carrying weight greater than 10 times your strength score, as usual).
- 
 **Stout Resilience.** You have advantage on saving throws against poison, and you have resistance against poison damage.
  
 **Tool Culture.** When making a skill check with any artisan tool you have proficiency with, treat a roll less than 7 as a 7. When you reach 7th level, instead treat a roll less than 14 as a 14. When you reach 14th level, instead level treat a roll less than 21 as a 21.
