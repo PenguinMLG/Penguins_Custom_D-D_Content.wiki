@@ -1,6 +1,7 @@
 # Welcome to Penguin's custom D&D content wiki!
 
-## Class Changes (Nothing here yet)
+## Class Changes
+(Nothing here yet)
 
 ## [Combat Changes](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
 A series of changes to the core D&D 5e combat system.
