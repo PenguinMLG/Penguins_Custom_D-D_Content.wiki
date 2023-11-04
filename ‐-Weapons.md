@@ -5,7 +5,6 @@
 * The Sickle now does 1d6 damage rather than 1d4.
 ## Ranged
 * The Heavy Crossbow now does 2d4 damage rather than 1d10.
-* You no longer have disadvantage on ranged weapon attacks from enemies being within 5 feet of you, so long as you are targeting an enemy within 5 feet of you.
 
 # Attributes
 ## Finesse
