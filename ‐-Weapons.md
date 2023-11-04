@@ -1,4 +1,6 @@
-* [Back to Combat](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
+* [Back to Combat](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
+  * [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
+
 # Buffs and Nerfs
 ## Melee
 * The Light Hammer now does 1d6 damage rather than 1d4.
