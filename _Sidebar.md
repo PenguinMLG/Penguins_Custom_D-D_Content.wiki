@@ -1,10 +1,10 @@
 * [Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
-  * [Class Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/Class-Changes)
+  * [Class Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Class-Changes)
   * [Combat Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
     * [Expanded Combat Rules](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/‐-Expanded-Combat-Rules)
     * [Lingering Wounds](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/--Lingering-Wounds)
     * [Weapons](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/‐-Weapons)
-  * Languages
+  * [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
   * [Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
     * [Alph](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/‐-Alph)
     * [Human](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/‐-Human)
