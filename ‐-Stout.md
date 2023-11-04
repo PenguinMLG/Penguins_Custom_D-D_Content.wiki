@@ -20,8 +20,6 @@
  
 **Fortune's seven.** Stout culture honors the Fortunate Seven, heroic Stouts of legend. That honor empowers all Stouts, including you. When you make a weapon attack roll, if the result on the die is a 7, the attack hits, even if the resulting total does not usually beat the target's armor class.
  
-**Stout Resilience.** You have advantage on saving throws against poison, and you have resistance against poison damage.
- 
 **Tool Culture.** When making a skill check with any artisan tool you have proficiency with, treat a roll less than 7 as a 7. When you reach 7th level, instead treat a roll less than 14 as a 14. When you reach 14th level, instead level treat a roll less than 21 as a 21.
  
 **Languages.** You can speak, read, and write two common languages of your choice. Most Stouts can at least speak _Cruish_, and many also speak either _Frosnat_ or _Sapalan_, but you are not required to chose any of them for either of your languages.
@@ -97,7 +95,7 @@ _Being the most common of the Stouts, Stone Stouts are the 'older brothers and s
 * **Motherly Instincts.** When an ally you can see within 60 feet of you is reduced to 0 hit points, until the end of your next turn, Your movement speed is doubled and you have resistance to damage from opportunity attacks.
 * **Cornered Ferocity.** When you are flanked, you have advantage on attacks against all creatures within 5 feet of you and you have resistance to bludgeoning, piercing, and slashing damage. This effect also triggers if you current hit points are equal to or less than your level.
 * **Bioluminescence.** You can cast the Light spell, targeting one of your body parts rather than something you touch or hold. The spell ends if you cast it again. Additionally, as an action, you can expend a hit die to cast Color Spray without expending a spell slot and without components. Constitution is your spell casting modifier for these spells.
-* **Carrion Consumer.** You are immune to disease.
+* **Carrion Consumer.** You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage.
 * **Water Aptitude.** You can hold your breath for up to 15 minutes, and you have a swim speed equal to your land speed.
 * **Climber.** You have proficiency in the Athletics skill. Additionally, you have a climbing speed equal to your land speed and have resistance to damage taken from falling.
 
