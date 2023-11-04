@@ -17,4 +17,4 @@
  
 **Iron Will.** The first time you would die, you can have your current hit points set to 1 instead. You can't use this feature again until you level up.
 
-**Languages.** You can speak, read, and write _Sapalan_ and common languages of your choice.
+**Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
