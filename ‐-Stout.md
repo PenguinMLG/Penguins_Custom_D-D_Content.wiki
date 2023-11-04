@@ -1,4 +1,5 @@
-* [Back to Lineages](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+* [Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+  * [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
 
 # Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
