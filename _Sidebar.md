@@ -1,7 +1,7 @@
 * [Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
-  * 
-  * [Combat](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
-  * 
+  * Class Changes
+  * [Combat Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
+  * Languages
   * [Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
     * [Alph](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/‐-Alph)
     * [Human](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/‐-Human)
