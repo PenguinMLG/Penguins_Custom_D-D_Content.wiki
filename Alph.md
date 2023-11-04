@@ -1,7 +1,3 @@
-* [Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
-  * [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
-
-# Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
 
 **Age.** An Alph must live 30 years after ascension before they are considered adults (Their prior age does not matter). One of the greatest benefits of becoming an Alph is the greatly increased lifespan, between 150 to 200 years.
