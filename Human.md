@@ -16,3 +16,5 @@
 **Relentless Endurance.** When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can't use this feature again until you finish a long rest.
  
 **Iron Will.** The first time you would die, you can have your current hit points set to 1 instead. You can't use this feature again until you level up.
+
+**Languages.** You can speak, read, and write _Sapalan_ and common languages of your choice.
