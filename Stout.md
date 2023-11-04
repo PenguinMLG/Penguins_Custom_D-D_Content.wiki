@@ -1,3 +1,4 @@
+# Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
  
 **Age.** Stouts come out of their _carvening_ with the appearance of a fully formed adult, but lack the cultural and technical knowledge that is necessary for a Stout to be considered mature. Stouts generally find themselves to be adults by the age of 21, or just after their "third seven." With preferable weathering and barring any freak accidents, Stouts can live a long, long time. The eldest Stout was recorded to have made it through seventy seven sevens, or just over 539 years.
