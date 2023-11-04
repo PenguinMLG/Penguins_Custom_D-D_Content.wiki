@@ -8,7 +8,7 @@
 ## Ranged
 * The Heavy Crossbow now does 2d4 damage rather than 1d10.
 
-# Attributes
+# Properties
 ## Finesse
 The Shortbow, Longbow, and Net now have the Finesse property.
 ## Light
