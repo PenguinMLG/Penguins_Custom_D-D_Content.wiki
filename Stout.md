@@ -19,7 +19,7 @@
  
 **Tool Culture.** When making a skill check with any artisan tool you have proficiency with, treat a roll less than 7 as a 7. When you reach 7th level, instead treat a roll less than 14 as a 14. When you reach 14th level, instead level treat a roll less than 21 as a 21.
  
-**Languages.** You can speak, read, and write in either _Cruish_, _Fell_, _Spren_, or _Zork_, and either _Frosnat_, _Roones_, or a common language of your choice. Storm Fathers and Carvers are the most common peoples for Stouts to interact with aside from themselves, and as such Stouts will often choose to learn one of their languages if they do not choose to learn another one of their own.
+**Languages.** You can speak, read, and write in _Cruish_ and another common language of your choice. Storm Fathers and Carvers are the most common peoples for Stouts to interact with aside from themselves, and as such Stouts will often choose to learn one of their languages if they do not choose to learn another one of their own.
 
 # Sub-Lineages
 ## Clay
