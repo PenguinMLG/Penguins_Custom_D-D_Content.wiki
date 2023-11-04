@@ -3,11 +3,11 @@
 ## Class Changes
 (Nothing here yet)
 
-## [Combat Changes](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
+## [Combat Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
 A series of changes to the core D&D 5e combat system.
 
-## Languages
+## [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
 A list of the common and exotic languages of the land.
 
-## [Lineages (Races)](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+## [Lineages (Races)](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
 A collection of Lineages meant to be balanced compared to each other and to fit the world lore. They are not meant to be balanced for use in games with other 'racial options' available.
