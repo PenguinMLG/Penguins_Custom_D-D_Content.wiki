@@ -1,3 +1,4 @@
+# Attributes
 **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1.
  
 **Age.** Minos' mature and age at about the same rate as humans did.
