@@ -8,12 +8,13 @@
 * You no longer have disadvantage on ranged weapon attacks from enemies being within 5 feet of you, so long as you are targeting an enemy within 5 feet of you.
 
 # Attributes
-## Ammunition
-* Weapons with the Ammunition property no longer add an ability modifier to damage rolls made with that weapon.
 ## Finesse
 The Shortbow and Longbow now have the Finesse property.
 ## Light
 The Dart now has the Light property.
+## Pure
+All weapons with the Ammunition property now also have the Pure property.
+* You do not add your ability modifier to damage rolls made with weapons with the Pure property.
 ## Special
 The Glaive, Halberd, and Pike now have the Special property.
 * You have disadvantage when you use a [Glaive/Halberd/Pike] to attack a target within 5 feet of you.
