@@ -1,4 +1,5 @@
-* [Back to Lineages](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+* [Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+  * [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
 
 # Attributes
 **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1.
