@@ -19,7 +19,7 @@
  
 **Tool Culture.** When making a skill check with any artisan tool you have proficiency with, treat a roll less than 7 as a 7. When you reach 7th level, instead treat a roll less than 14 as a 14. When you reach 14th level, instead level treat a roll less than 21 as a 21.
  
-**Languages.** You can speak, read, and write two common languages of your choice. Most Stouts can at least speak _Cruish_, and many also speak either _Frosnat_ or _Sapalan_, but you are not required to chose any of them for either of your languages.
+**Languages.** You can speak, read, and write in either _Cruish_ or _Frosnat_ and one other common language of your choice. Most Stouts at least speak either _Cruish_ or _Frostnat_, and often speak both.
 
 # Sub-Lineages
 ## Clay
