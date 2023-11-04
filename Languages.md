@@ -61,4 +61,4 @@ It takes three times as long to impart information when speaking _Thieves' Cant_
 ### _Zork_
 * Language of the Themr
 
-_Zork_ lacks a written form. Additionally, a creature that speaks _Zork_ is able to communicate any idea to a creature that is willing to listen, though the speaker is not granted any special ability to understand other languages from understanding _Zork_. Finally, Themr speak to each other using _Zork_ and as such have no ability to understand other languages at all.
+_Zork_ lacks a written form. Additionally, a creature that speaks _Zork_ is able to be understood by anyone listening, even if the speaker and the listener do not share a language. Finally, Themr speak to each other using _Zork_ and as such have no ability to understand other languages at all.
