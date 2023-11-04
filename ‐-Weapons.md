@@ -9,7 +9,7 @@
 
 # Attributes
 ## Finesse
-The Shortbow, Longbow, and net now have the Finesse property.
+The Shortbow, Longbow, and Net now have the Finesse property.
 ## Light
 The Dart now has the Light property.
 ## Pure
