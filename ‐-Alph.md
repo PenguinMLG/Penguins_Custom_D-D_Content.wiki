@@ -4,7 +4,7 @@
 # Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
 
-**Age.** An Alph must live 30 years after ascention before they are considered adults (Their prior age does not matter). One of the greatest benefits of becoming an Alph is the greatly increased lifespan, between 150 to 200 years.
+**Age.** An Alph must live 30 years after ascension before they are considered adults (Their prior age does not matter). One of the greatest benefits of becoming an Alph is the greatly increased lifespan, between 150 to 200 years.
 
 **Creature Type.** You are a Humanoid with a subtype of Alph.
 
@@ -12,13 +12,9 @@
 
 **Land Speed.** You can move 30 feet at haste while grounded.
 
-**Awakened Mind.** You have advantage on saving throws against being charmed, and magic can't put you to sleep.
+**Diet.** Alphs, being what they are, mostly find the idea of eating other creatures to be quite distasteful, since their friends and family could all have originated from any of the many wild animals in nature. Many Alphs are vegan, and almost all are vegetarian. Those whom still partake in meat are often looked upon as immature and unable to let go of their past lifestyle, and are judged by other Alphs, but are not hated for it.
 
-**Meditate.** Alphs do not intentionally sleep. Instead they meditate in a way that keeps them semi-lucid for 4 hours out of each day. While Meditating, an Alph is able to respond to questions in a limited manner and can pull themselves to full lucidity in a moment's notice if danger is made readily apparent. After resting in this way, you gain the same benefit other humanoids would from 8 hours of sleep.
-
-**Diet.** Alphs, being what they are, mostly find the idea of eating other creatures to be quite distasteful, since their friends and family could all have originated from any of the many wild animals in nature. Many Alphs are vegan, and almost all are vegetarian. Those whom still partake in meat are often looked upon as immature and unable to let go of their past lifestyle, but are not hated for it.
-
-**Languages.** You can speak, read, and write Druidic and one other common language of your choice. Being the language of the peoples that first originated the Alphs, Their language is still spoken as the primary one amongst their people. Alphs view each Druid they meet as a friend, unless they are given an extremely compelling reason not to.
+**Languages.** You can speak, read, and write _Druidic_ and one other common language of your choice. Being the language of the peoples that first originated the Alphs, Their language is still spoken as the primary one amongst their people. Alphs view each Druid they meet as a friend, unless they are given an extremely compelling reason not to.
 
 # Alph Traits
 ## Greater Alph Trait
@@ -27,7 +23,7 @@
 * **Shell.** You have some form of shell, carapace, exoskeleton or other external plating. You gain a +1 bonus to AC. While not wearing armor, this bonus increases to a +2.
 * **Secondary Arms.** You have a secondary set of arms, located just below your first set. These lesser arms can be used for various small tasks while the primary set are being used, but cannot hold shields, use magic items that are not scrolls or potions, or make attacks.
 * **Aquatic Adaptations.** You have gills located on your chest, back, neck, face, or another body part of your choice, and your body is able to detect movement in the waters. You gain the ability to breathe underwater, have a swim speed equal to your land speed, and have 20 feet of blindsight while you are fully submerged. This blindsight can only see thing in the body of water you're currently submerged within.
-* **Burrower.** Your arms and legs still bear claws that assist with digging. You can make a Claw attack with a free hand, which is a melee weapon attack with which you are proficient. It deals 1d4+Str slashing damage on a hit. When you make an attack with your Claw, you can make another attack with your claw as a bonus action if your other hand is free. Additionally, while not in combat, you have a burrow speed of 5 feet. This speed can only be used on materials softer than stone and only if your land speed is greater than 0.
+* **Burrower.** Your arms and legs still bear claws that assist with digging. You can make a Claw attack with a free hand, which is a melee weapon attack with which you are proficient. It deals 1d6+Str slashing damage on a hit. When you make an attack with your Claw, you can make another attack with your claw as a bonus action if your other hand is free. Additionally, while not in combat, you have a burrow speed of 5 feet. This speed can only be used on materials softer than stone and only if your land speed is greater than 0.
 * **Pack Tactics.** You were once part of a tribe of hunting animals, that training still lives within you. You may give yourself advantage on an attack roll against a creature if at least one of your allies is within 5 feet of the creature and the ally isn't incapacitated. Once you give yourself advantage this way, you cannot do so again until your next turn.
 
 ## Lesser Alph Traits
