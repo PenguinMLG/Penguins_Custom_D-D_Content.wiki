@@ -8,6 +8,8 @@
       * [Regenerating Resources](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#regenerating-resources)
     * [Lingering Wounds](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lingering-Wounds)
     * [Weapons](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons)
+      * [Buffs and Nerfs](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons#buffs-and-nerfs)
+      * [Properties](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons#properties)
   * [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
   * [Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
     * [Alph](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Alph)
