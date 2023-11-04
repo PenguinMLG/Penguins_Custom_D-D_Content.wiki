@@ -11,7 +11,7 @@
 
 **Diet.** Alphs, being what they are, mostly find the idea of eating other creatures to be quite distasteful, since their friends and family could all have originated from any of the many wild animals in nature. Many Alphs are vegan, and almost all are vegetarian. Those whom still partake in meat are often looked upon as immature and unable to let go of their past lifestyle, and are judged by other Alphs, but are not hated for it.
 
-**Languages.** You can speak, read, and write _Druidic_ and one other common language of your choice. Being the language of the peoples that first originated the Alphs, Their language is still spoken as the primary one amongst their people. Alphs view each Druid they meet as a friend, unless they are given an extremely compelling reason not to.
+**Languages.** You can speak, read, and write _Druidic_ and two other common languages of your choice. Being the language of the peoples that first originated the Alphs, Their language is still spoken as the primary one amongst their people. Alphs view each Druid they meet as a friend, unless they are given an extremely compelling reason not to.
 
 # Alph Traits
 ## Greater Alph Trait
