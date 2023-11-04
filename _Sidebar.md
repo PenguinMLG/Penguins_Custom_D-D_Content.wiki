@@ -13,6 +13,8 @@
   * [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
   * [Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
     * [Alph](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Alph)
+      * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Alph#attributes)
+      * [Alph Traits](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Alph#alph-traits)
     * [Human](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Human)
     * [Manngeier](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Manngeier)
     * [Minos](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Minos)
