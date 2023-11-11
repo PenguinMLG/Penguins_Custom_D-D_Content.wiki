@@ -45,8 +45,8 @@ _Some Humans are born possessing the Arcane Heart, a power that allows them to c
 ## Savantal
 _Savantal Humans are masters of many crafts and skills, and are extremely talented. Savantals are believed to have originally been a group of Humans whom lived with and studied alongside Stouts and Carvers, and are often able to speak one of the languages favored by them._
 
-* Tool Proficiency. You gain proficiency with one artisan tool of your choice.
+**Tool Proficiency.** You gain proficiency with one artisan tool of your choice.
 
-* Half-Feat. You gain one Feat of your choice that raises an ability score by one.
+**Half-Feat.** You gain one Feat of your choice that raises an ability score by one.
 
-* Feat. You gain one Feat of your choice.
+**Feat.** You gain one Feat of your choice.
