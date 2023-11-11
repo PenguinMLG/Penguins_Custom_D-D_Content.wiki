@@ -40,7 +40,7 @@
       * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Minos#attributes)
     * [Stout](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Stout)
       * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Stout#attributes)
-      * [Sub-Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Human#sub-lineages)
+      * [Sub-Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Stout#sub-lineages)
     * [Wyrmian](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Wyrmian)
       * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Wyrmian#attributes)
       * [Sub-Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Wyrmian#sub-lineages)
