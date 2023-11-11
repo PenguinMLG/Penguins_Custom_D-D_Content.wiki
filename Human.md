@@ -47,6 +47,6 @@ _Savantal Humans are masters of many crafts and skills, and are extremely talent
 
 **Tool Proficiency.** You gain proficiency with one artisan tool of your choice.
 
-**Half-Feat.** You gain one Feat of your choice that raises an ability score by one.
+**Half-Feat.** You gain one Feat of your choice that increases an ability score by one.
 
 **Feat.** You gain one Feat of your choice.
