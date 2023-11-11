@@ -34,6 +34,7 @@
       * [Alph Traits](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Alph#alph-traits)
     * [Human](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Human)
       * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Human#attributes)
+      * [Sub-Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Human#sub-lineages)
     * [Manngeier](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Manngeier)
       * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Manngeier#attributes)
     * [Minos](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Minos)
