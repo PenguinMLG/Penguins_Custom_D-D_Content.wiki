@@ -49,7 +49,7 @@ _Genarel Humans are the common folk, those without flashy magic or excessive cap
 
 **Ability Score Increase.** You increase one Ability Score by 2 and increase all others by 1.
 
-**Handy Folk.** You add a +1 to every skill check you lack proficiency in. This bonus increases to a +2 at level 9, and to a +3 at level 17.
+**Handy Folk.** you can add half your proficiency bonus, rounded down, to any ability check you make that doesn't already include your proficiency bonus. (This effect stacks with Jack of All Trades.)
 
 ## Savantal
 _Savantal Humans are masters of many crafts and skills, and are extremely talented. Savantals are believed to have originally been a group of Humans whom lived with and studied alongside Stouts and Carvers, and are often able to speak one of the languages favored by them._
