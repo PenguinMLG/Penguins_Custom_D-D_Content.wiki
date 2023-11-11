@@ -5,7 +5,7 @@
  
 **Creature Type.** You are a Humanoid with a sub-type of Human.
  
-**Size.** Adult Humans were about 4 feet to 7 feet tall, and weighed anywhere between 130 to 400 pounds. your size is Medium.
+**Size.** Adult Humans were about 4 feet to 7 feet tall, and weighed anywhere between 130 to 400 pounds. Your size is Medium.
  
 **Land Speed.** You can move 30 feet at haste while grounded.
  
