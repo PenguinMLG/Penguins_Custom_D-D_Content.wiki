@@ -19,7 +19,7 @@
 
 # Sub-Lineages
 ## Arcane Heart
-_Some Humans are born possessing the Arcane Heart, a power that allows them to channel magic at the expense of their life force. They are often recruited into the military for their country, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
+_Some Humans are born possessing the Arcane Heart, a power that allows them to channel strong magics at the expense of their life force. They are often recruited into the military for their country, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
 
 **Arcane Heart Cantrip.** Pick one of the following cantrips. You can cast it at will without material, verbal, or somatic components, and it does not require concentration when cast this way. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 * Dancing Lights
