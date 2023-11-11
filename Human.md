@@ -40,6 +40,7 @@ _Some Humans are born possessing the Arcane Heart, a power that allows them to c
 * Identify (1st Level)
 * Immovable Object (2nd Level)
 * Magic Weapon (2nd Level)
+* Pass Without Trace (2nd Level)
 * Spiritual Weapon (2nd Level)
 
 ## Savantal
