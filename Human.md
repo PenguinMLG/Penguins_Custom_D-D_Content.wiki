@@ -12,8 +12,6 @@
 **Skilled.** You gain proficiency in a skill of your choice.
  
 **Relentless Endurance.** When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can't use this feature again until you finish a long rest.
- 
-**Fortitude.** Whenever you take the dodge action, you may expend a hit-die, roll it, add your constitution modifier, and regain hit points equal to the result.
 
 **Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
 
@@ -43,3 +41,12 @@ _Some Humans are born possessing the Arcane Heart, a power that allows them to c
 * Immovable Object (2nd Level)
 * Magic Weapon (2nd Level)
 * Spiritual Weapon (2nd Level)
+
+## Savantal
+_Savantal Humans are masters of many crafts and skills, and are extremely talented. Savantals are believed to have originally been a group of Humans whom lived with and studied alongside Stouts and Carvers, and are often able to speak one of the languages favored by them._
+
+* Tool Proficiency. You gain proficiency with one artisan tool of your choice.
+
+* Half-Feat. You gain one Feat of your choice that raises an ability score by one.
+
+* Feat. You gain one Feat of your choice.
