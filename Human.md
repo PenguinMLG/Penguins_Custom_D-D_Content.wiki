@@ -1,5 +1,4 @@
 # Attributes
-**Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
  
 **Age.** Humans were considered to be adults some time after their early 20s. According to official records, the longest a human ever lived was a little more a century.
  
@@ -18,6 +17,8 @@
 # Sub-Lineages
 ## Arcane Heart
 _Some Humans are born possessing the Arcane Heart, a power that allows them to channel strong magics at the expense of their life force. They are often recruited into the military for their country, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
+
+**Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
 **Arcane Heart Cantrip.** Pick one of the following cantrips (choose when you select this Sub-Lineage). You can cast it at will without material, verbal, or somatic components, and it does not require concentration when cast this way. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 * Dancing Lights
@@ -43,8 +44,17 @@ _Some Humans are born possessing the Arcane Heart, a power that allows them to c
 * Pass Without Trace (2nd Level)
 * Spiritual Weapon (2nd Level)
 
+## Genarel
+_Genarel Humans are the common folk, those without flashy magic or excessive capability. That is not to say that they are weak or worthless. Genarels are greater than the sum of their parts, and are able to do just about anything in a passable - if not impressive or exemplary - manner._
+
+**Ability Score Increase.** You increase one Ability Score by 2 and increase all others by 1.
+
+**Handy Folk.** You add a +1 to every skill check you lack proficiency in. This bonus increases to a +2 at level 9, and to a +3 at level 17.
+
 ## Savantal
 _Savantal Humans are masters of many crafts and skills, and are extremely talented. Savantals are believed to have originally been a group of Humans whom lived with and studied alongside Stouts and Carvers, and are often able to speak one of the languages favored by them._
+
+**Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
 **Tool Proficiency.** You gain proficiency with one artisan tool of your choice.
 
