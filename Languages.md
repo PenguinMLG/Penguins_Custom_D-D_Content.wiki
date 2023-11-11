@@ -61,7 +61,7 @@ _Geiergesprach_ lacks a written form.
 ## _Sapalan_
 * Language of the Humans
 
-_Sapalan_ has no special properties. In fact, the only reason this language is Exotic is because the human continent dropped into the aether and exterminated nearly all of the people that spoke the language.
+_Sapalan_ has no special properties. In fact, the only reason this language is Exotic is because the human continent dropped into the aether and said event exterminated nearly all of the people that spoke the language.
 
 ## _Sigranliad_
 * Language of the Scriveners
