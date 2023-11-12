@@ -15,31 +15,29 @@
 **Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
 
 # Sub-Lineages
-Preface: These sub-lineages are not meant to represent different ethnicities, races, or cultures, but rather the specific skill sets that any one person may have regardless of any visual qualities they possess. Those with the power of the Arcane Heart pursue perfecting their innate magic, while Savants pick a capability and hone it to perfection, and Generalists learn how to be self sufficient and do just about anything on their own. No matter the skin tone, age, gender, or religious beliefs of your character, they can pick any of these options.
+Preface: These sub-lineages are a representation of skillsets and serve only for player identification purposes. There are no visual differences between Sub-Lingeages and 
 
-## Arcane Heart
-_Some Humans are born possessing the Arcane Heart, a power that allows them to channel strong magics at the expense of their life force. They are often recruited into the military for their country or nation, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
+## Arcanist
+_Some Humans, through immense practice, develop a tenuous connection to the arcane, and while not necessarily able to wield magic in the traditional sense, are able to use their own life force to power a small subset of spells. They are often recruited into some form of special service for their country or nation, or end up as powerful allies to nobles._
 
 **Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
-**Arcane Heart Cantrip.** Choose a cantrip from any classes' spell list (choose when you select this Sub-Lineage). You can cast that cantrip at will without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
+**Arcanist Cantrip.** Choose a cantrip from any classes' spell list. You can cast that cantrip at will without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
-**Arcane Heart Spell.** Choose a first level spell from any classes' spell list (choose when you select this Sub-Lineage). You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
+**Arcanist Spell.** Choose a first level spell from any classes' spell list. You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
 ## Generalists
-_Those who learn to ply their hand to many trades are often called Generalists, and lack flashy magic or excessive capability at a small set of skills. That is not to say that they are weak or worthless. Generalists are greater than the sum of their parts, and are able to do just about anything in a passable - if not particularly impressive or exemplary - manner._
+_Generalists are those who learn to ply their hand to many trades, and lack flashy magic or excessive capability at a small set of skills. That is not to say that they are weak or worthless. Generalists are greater than the sum of their parts, and are able to do just about anything in a passable - if not particularly impressive or exemplary - manner._
 
-**Ability Score Increase.** You increase one Ability Score by 2 and increase all others by 1.
+**Ability Score Increase.** You increase all Ability Scores by 1.
 
-**Handy Folk.** you can add half your proficiency bonus, rounded down, to any ability check you make that doesn't already include your proficiency bonus. (This effect stacks with Jack of All Trades.)
+**Handy Folk.** you have a +1 to any ability check you make that doesn't already include your proficiency bonus. (This effect stacks with Jack of All Trades.)
 
 ## Savants
-_Savants are masters of many crafts and skills, and are extremely talented. Savants get along with Stouts and Carvers best due to a shared interest in perfecting a skill or craft, and as a result are often able to speak one of the languages favored by them._
+_Savants are masters of a specific craft or skill, and are extremely talented. Savants get along with Stouts and Carvers best due to a shared interest in perfecting a skill or craft, and as a result are often able to speak one of the languages favored by them._
 
 **Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
 **Tool Proficiency.** You gain proficiency with one artisan tool of your choice.
 
-**Half-Feat.** You gain one Feat of your choice that increases an ability score by one.
-
-**Feat.** You gain one Feat of your choice.
+**Feats.** You gain two Feats of your choice, one of which must increase an ability score by one, and the other must not.
