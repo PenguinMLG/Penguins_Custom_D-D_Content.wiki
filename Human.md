@@ -15,7 +15,7 @@
 **Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
 
 # Sub-Lineages
-_Preface: These sub-lineages are not meant to represent different ethnicities, races, or cultures, but rather the specific skill sets that any one person may have regardless of any visual qualities they possess. Those with the power of the Arcane Heart pursue perfecting their innate magic, while Savants pick a capability and hone it to perfection, and Generalists learn how to be self sufficient and do just about anything on their own. No matter the skin tone, age, gender, or religious beliefs of your character, they can pick any of these options._
+Preface: These sub-lineages are not meant to represent different ethnicities, races, or cultures, but rather the specific skill sets that any one person may have regardless of any visual qualities they possess. Those with the power of the Arcane Heart pursue perfecting their innate magic, while Savants pick a capability and hone it to perfection, and Generalists learn how to be self sufficient and do just about anything on their own. No matter the skin tone, age, gender, or religious beliefs of your character, they can pick any of these options.
 
 ## Arcane Heart
 _Some Humans are born possessing the Arcane Heart, a power that allows them to channel strong magics at the expense of their life force. They are often recruited into the military for their country or nation, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
