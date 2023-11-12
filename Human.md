@@ -40,4 +40,4 @@ _Savants are masters of a specific craft or skill, and are extremely talented. S
 
 **Tool Proficiency.** You gain proficiency with one artisan tool, gaming set, or musical instrument, of your choice, or you gain proficiency with either land vehicles, sea vehicles, or sky vehicles.
 
-**Feats.** You gain two Feats of your choice, one of which must increase an ability score by one, and the other must not.
+**Feat.** You gain one Feat of your choice.
