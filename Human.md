@@ -38,6 +38,6 @@ _Savants are masters of a specific craft or skill, and are extremely talented. S
 
 **Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
-**Tool Proficiency.** You gain proficiency with one artisan tool, gaming set, musical instrument, or vehicle of your choice.
+**Tool Proficiency.** You gain proficiency with one artisan tool, gaming set, or musical instrument, of your choice, or you gain proficiency with either land vehicles, sea vehicles, or sky vehicles.
 
 **Feats.** You gain two Feats of your choice, one of which must increase an ability score by one, and the other must not.
