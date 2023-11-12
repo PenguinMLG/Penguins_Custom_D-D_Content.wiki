@@ -15,36 +15,16 @@
 **Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
 
 # Sub-Lineages
-**_Preface: These sub-lineages are not meant to represent different ethnicities, races, or cultures, but rather the specific skill sets that any one person may have regardless of any visual qualities they possess. Those with the power of the Arcane Heart pursue perfecting their magic. _**
+_Preface: These sub-lineages are not meant to represent different ethnicities, races, or cultures, but rather the specific skill sets that any one person may have regardless of any visual qualities they possess. Those with the power of the Arcane Heart pursue perfecting their innate magic, while Savants pick a capability and hone it to perfection, and Generalists learn how to be self sufficient and do just about anything on their own. No matter the skin tone, age, gender, or religious beliefs of your character, they can pick any of these options._
 
 ## Arcane Heart
-_Some Humans are born possessing the Arcane Heart, a power that allows them to channel strong magics at the expense of their life force. They are often recruited into the military for their country, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
+_Some Humans are born possessing the Arcane Heart, a power that allows them to channel strong magics at the expense of their life force. They are often recruited into the military for their country or nation, or end up as powerful allies to nobles. Being an Arcane Heart is one of the few ways for a commoner to become powerful enough to bargain with a noble on equal footing._
 
 **Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
-**Arcane Heart Cantrip.** Pick one of the following cantrips (choose when you select this Sub-Lineage). You can cast it at will without material, verbal, or somatic components, and it does not require concentration when cast this way. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
-* Dancing Lights
-* Friends
-* Light
-* Mage Hand
-* Magic Stone
-* Mending
-* Shillelagh
-* Shape Water
-* Sword Burst
-* True Strike
+**Arcane Heart Cantrip.** Choose a cantrip from any classes' spell list (choose when you select this Sub-Lineage). You can cast that cantrip at will without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
-**Arcane Heart Spell.** Pick one of the following spells (choose when you select this Sub-Lineage). You can expend a Hit Die to cast that spell at the listed level without material, verbal, or somatic components, and it does not require concentration when cast this way. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
-* Armor of Agathys (2nd Level)
-* Arcane Lock (2nd Level)
-* Darkvision (2nd Level)
-* Find Familiar (1st Level)
-* Heroism (1st Level)
-* Identify (1st Level)
-* Immovable Object (2nd Level)
-* Magic Weapon (2nd Level)
-* Pass Without Trace (2nd Level)
-* Spiritual Weapon (2nd Level)
+**Arcane Heart Spell.** Choose a first level spell from any classes' spell list (choose when you select this Sub-Lineage). You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
 ## Generalists
 _Those who learn to ply their hand to many trades are often called Generalists, and lack flashy magic or excessive capability at a small set of skills. That is not to say that they are weak or worthless. Generalists are greater than the sum of their parts, and are able to do just about anything in a passable - if not particularly impressive or exemplary - manner._
