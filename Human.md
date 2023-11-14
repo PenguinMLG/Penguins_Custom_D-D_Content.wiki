@@ -15,7 +15,7 @@
 **Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
 
 # Sub-Lineages
-Preface: These sub-lineages are a representation of skillsets and serve only for player identification purposes. There are no visual differences between Sub-Lingeages and 
+Preface: These sub-lineages are a representation of skillsets and serve only for player identification purposes. There are no visual differences between any of the Sub-Lingeages.
 
 ## Arcanist
 _Some Humans, through immense practice, develop a tenuous connection to the arcane, and while not necessarily able to wield magic in the traditional sense, are able to use their own life force to power a small subset of spells. They are often recruited into some form of special service for their country or nation, or end up as powerful allies to nobles._
