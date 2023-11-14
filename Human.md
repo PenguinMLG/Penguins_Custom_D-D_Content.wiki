@@ -24,7 +24,7 @@ _Some Humans, through immense practice, develop a tenuous connection to the arca
 
 **Arcanist Cantrip.** Choose a cantrip from any classes' spell list. You can cast that cantrip at will without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
-**Arcanist Spell.** Choose a first level spell from any classes' spell list. You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
+**Arcanist Spell.** Choose two first level spells from any classes' spell list (they need not be form the same list). You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
 ## Generalists
 _Generalists are those who learn to ply their hand to many trades, and lack flashy magic or excessive capability at a small set of skills. That is not to say that they are weak or worthless. Generalists are greater than the sum of their parts, and are able to do just about anything in a passable - if not particularly impressive or exemplary - manner._
