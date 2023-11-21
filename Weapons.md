@@ -1,7 +1,7 @@
 # Buffs and Nerfs
 ## Melee
 * The Light Hammer now does 1d6 damage rather than 1d4.
-  * W
+  * The intent is to bring the Light Hammer into line with the other weapons, namely the Hand Axe, which has the same qualities but deals slashing damage and until this change had a better damage die and thus left the Light Hammer with no real use case.
 * The Sickle now does 1d6 damage rather than 1d4.
 ## Ranged
 * The Heavy Crossbow now does 2d4 damage rather than 1d10.
