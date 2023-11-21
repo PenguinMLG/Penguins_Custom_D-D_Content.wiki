@@ -18,7 +18,6 @@ Whenever a PC rolls a critical hit or kills a creature of suitable challenge (GM
 * Superiority Die
 * Arcane Shot
 * Fighting Spirit
-* Psionic Energy Die
 ### Monk
 * Ki
 ### Ranger
