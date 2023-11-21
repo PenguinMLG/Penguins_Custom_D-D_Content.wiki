@@ -3,8 +3,13 @@
 * The Light Hammer now does 1d6 damage rather than 1d4.
   * The intent is to bring the Light Hammer into line with the other weapons, namely the Hand Axe, which has the same qualities but deals slashing damage and until this change had a better damage die and thus left the Light Hammer with no real use case.
 * The Sickle now does 1d6 damage rather than 1d4.
+  * The intent is to bring the Sickle in line with other one handed melee weapons in the simple classification. 
 ## Ranged
-* The Heavy Crossbow now does 2d4 damage rather than 1d10.
+  * many of the changes are made to reflect the Pure property's shift in weapon strength balance.
+* The Light Crossbow now does 2d4 of damage rather than 1d8.
+* The Longbow now does 2d4 of damage rather than 1d8.
+* The Heavy Crossbow now does 3d4 damage rather than 1d10.
+
 
 # Properties
 ## Finesse
