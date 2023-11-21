@@ -1,7 +1,7 @@
 # Buffs and Nerfs
 ## Melee
 * The Light Hammer now does 1d6 damage rather than 1d4.
-** W
+  * W
 * The Sickle now does 1d6 damage rather than 1d4.
 ## Ranged
 * The Heavy Crossbow now does 2d4 damage rather than 1d10.
