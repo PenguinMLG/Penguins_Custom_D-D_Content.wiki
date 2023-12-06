@@ -1,6 +1,6 @@
 # Welcome to Penguin's custom D&D content wiki!
 
-## Class Changes[Class Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Class-Changes)
+## [Class Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Class-Changes)
 Various edits to the rules of classes and sub-classes.
 
 ## [Combat Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
