@@ -97,7 +97,7 @@ You increase your piety score to ??? when you honor ??? or ??? by:
 * 
 * 
 
-Your piety score to ??? decreases if you diminish ???’s influence in the world, impede her work, or ??? by:
+Your piety score to ??? decreases if you diminish ???’s influence in the world, impede ??? work, or ??? by:
 * 
 * 
 * 
