@@ -13,18 +13,19 @@ Your piety score to Selenarion decreases if you diminish the Judge’s influence
 * Engaging in acts of vengeance or excessive retribution.
 * moving an object from a state of balance. (tipping a level scale, knocking over an even stack of bricks, grabbing a knife off the edge of a table.)
 
-## Piety 3+ | Observer of Balance
+### Piety 3+ | Observer of Balance
 As a devotee of Selenarion, You have become attuned to the balance of the world. You can call on Selenarion’s favor to cast _Calm Emotions_ with this trait, requiring no material components, a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell.
 
-## Piety 10+ | Pursuer of Balance
+### Piety 10+ | Pursuer of Balance
 As a reaction, you can negate one source of advantage or disadvantage on one attack, skill check, or saving throw made by a creature within 60 feet of you that you can see. You can use this trait a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest.
 
-## Piety 25+ | Keeper of Balance
+### Piety 25+ | Keeper of Balance
 As a bonus action, you can call on Selenarion’s blessing, gaining the following benefit until the end of your next turn, Attacks, skill checks, and saving throws made by creatures within 300 feet of you forgo rolling the d20, and instead treat the die as having rolled a 10 (before applying bonuses). Effects that roll die to calculate damage instead take the maximum value for each die, divided by two (before applying bonuses). Once you use this trait, you can’t do so again until you finish a long rest.
 
-## Piety 50+ | Champion of Balance
+### Piety 50+ | Champion of Balance
 You can increase your Wisdom or Intelligence score by 2 and also increase your maximum for that score by 2.
 ***
+
 # Aviara, Goddess of Plumage
 ## Biography
 qwertyqwertyqwerty
@@ -40,17 +41,73 @@ Your piety score to Aviara decreases if you diminish Aviara’s influence in the
 * Falsifying a vision or divination.
 * Selling feathers or divinations.
 
-## Piety 3+ | Feather Catcher
-As a devotee of Aviara, You can glimpse small fragments of the future. When you finish a long rest, roll a d20s and record the number rolled. You can replace any attack roll, saving throw, or ability check made by you or a creature that you can see with the foretelling roll. You must choose to do so before the roll, and you can replace a roll in this way only once per turn.
+### Piety 3+ | Plume Finder
+As a devotee of Aviara, You can glimpse small fragments of the future. When you finish a long rest, roll a d20 and record the number rolled. You can replace any attack roll, saving throw, or ability check made by you or a creature that you can see with the foretelling roll. You must choose to do so before the roll, and you can replace a roll in this way only once per turn. Each foretelling roll can be used only once. When you finish a long rest, you lose any unused foretelling rolls.
 
-Each foretelling roll can be used only once. When you finish a long rest, you lose any unused foretelling rolls.
+Additionally, You have advantage on Animal Handling Checks relating to birds.
 
-## Piety 10+ | Pursuer of Balance
+### Piety 10+ | Plume Watcher
+You can cast _Augury_ with this trait, a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell. When cast this way, the regular material component is replaced by 5 feathers, each from a different species of bird.
 
+### Piety 25+ | Plume Bearer
+You can cast _Divination_ with this trait, a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell. When cast this way, the regular material component is replaced by a live bird, which acts as the mouthpiece through which the higher power you contact speaks to you. The bird leaves immediately after giving the reply and cannot be recaptured by you or any of your allies.
 
-## Piety 25+ | Keeper of Balance
+### Piety 50+ | Champion of Plumes
+You can increase your Wisdom or Charisma score by 2 and also increase your maximum for that score by 2.
+***
 
+# Barly, God of Discovery
+## Biography
+qwertyqwertyqwerty
 
-## Piety 50+ | Champion of Balance
+## Piety
+You increase your piety score to Barly when you honor him or writing by:
+* Uncovering a forgotten text, art piece, technology, or spell.
+* Learning or teaching a language or new skill.
+* Finish a creative work of at least medium scale.
+
+Your piety score to Barly decreases if you diminish his influence in the world, impede his work, or damaging creative works by:
+* Destroying books, scrolls, paintings, or other forms of art.
+* Plagiarizing another's work.
+* Denying readily givable knowledge to someone who wants to learn.
+
+### Piety 3+ | Seeker of Knowledge
+As a devotee of Barly, your pursuit of knowledge and artistry has been suitably rewarded. Whenever you finish a long rest, you may pick a number of skills that you lack proficiency in equal to half your intelligence modifier (minimum of one), and gain proficiency in them until the end of your next long rest. This proficiency is not developed enough for you to teach it to another person.
+
+### Piety 10+ | Bearer of Knowledge
+You can cast _Tongues_ with this trait, requiring no material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Intelligence is your spellcasting ability for this spell. When cast this way, the spell lasts for a number of hours equal to double your intelligence modifier (minimum of two hours), instead of one hour. This magical ability does not enable you to teach languages you don't know, nor does it allow you to teach a language you do know to a creature that you don't share at least one language with.
+
+### Piety 25+ | Giver of Knowledge
+You can cast _Leomund's Secret Chest_ with this trait. You can't do so again until you finish a long rest. When you first achieve this level of Piety, Barley will grant the material components needed to you. The materials will not be provided again, even if you drop below this piety level and re-attain it. If your Piety to Barly falls below this level, the spell continues to function as normal, but you will be unable to recall the chest until you re-attain this level.
+
+### Piety 50+ | Champion of Discovery
 You can increase your Intelligence or Charisma score by 2 and also increase your maximum for that score by 2.
+***
+
+# ???
+## Biography
+qwertyqwertyqwerty
+
+## Piety
+You increase your piety score to ??? when you honor ??? or ??? by:
+* 
+* 
+* 
+
+Your piety score to ??? decreases if you diminish ???’s influence in the world, impede her work, or ??? by:
+* 
+* 
+* 
+
+### Piety 3+ | 
+
+
+### Piety 10+ | 
+
+
+### Piety 25+ | 
+
+
+### Piety 50+ | 
+You can increase your ??? or ??? score by 2 and also increase your maximum for that score by 2.
 ***
