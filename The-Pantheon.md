@@ -64,9 +64,9 @@ You can increase your Wisdom or Charisma score by 2 and also increase your maxim
 qwertyqwertyqwerty
 
 ## Piety
-You increase your piety score to Barly when you honor him or writing by:
+You increase your piety score to Barly when you honor him or discovery by:
 * Uncovering a forgotten text, art piece, technology, or spell.
-* Learning or teaching a language or new skill.
+* Learning or teaching a language or skill.
 * Finish a creative work of at least medium scale.
 
 Your piety score to Barly decreases if you diminish his influence in the world, impede his work, or damaging creative works by:
