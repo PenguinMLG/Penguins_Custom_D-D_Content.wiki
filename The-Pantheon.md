@@ -1,2 +1,1 @@
-# Selenarion
-## The Celestial Mediator
+# Selenarion, Celestial Mediator
