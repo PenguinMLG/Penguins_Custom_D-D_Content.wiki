@@ -6,8 +6,7 @@ qwertyqwertyqwerty
 You increase your piety score to Selenarion when you honor it or the scales by:
 * Acting as a mediator to a disagreement that otherwise would not affect you.
 * Allowing a foe to regain their footing or recover a dropped item.
-* Ensuring equal distribution of rewards to deserving peoples.
-
+* Ensuring equal distribution of rewards to deserving peoples.  
 Your piety score to Selenarion decreases if you diminish the Judge’s influence in the world, impede it's work, or disrupt the scales by:
 * Denying another the ability to defend themselves verbally or physically.
 * Engaging in acts of vengeance or excessive retribution.
@@ -33,7 +32,7 @@ qwertyqwertyqwerty
 You increase your piety score to Aviara when you honor her or birds by:
 * Caring for a nest of birds for an extended period of time.
 * Offering helpful guidance to another whom requests it.
-* Wearing feathers on yourself to show your devotion to Aviara.
+* Wearing feathers on yourself to show your devotion to Aviara.  
 Your piety score to Aviara decreases if you diminish Aviara’s influence in the world, impede her work, or harm birds by:
 * Killing, eating, plucking the feathers of, or otherwise harming birds or their eggs.
 * Falsifying a vision or divination.
