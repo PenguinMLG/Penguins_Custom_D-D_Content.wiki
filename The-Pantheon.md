@@ -7,6 +7,7 @@ You increase your piety score to Selenarion when you honor it or the scales by:
 * Acting as a mediator to a disagreement that otherwise would not affect you.
 * Allowing a foe to regain their footing or recover a dropped item.
 * Ensuring equal distribution of rewards to deserving peoples.
+
 Your piety score to Selenarion decreases if you diminish the Judge’s influence in the world, impede it's work, or disrupt the scales by:
 * Denying another the ability to defend themselves verbally or physically.
 * Engaging in acts of vengeance or excessive retribution.
