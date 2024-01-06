@@ -1,3 +1,7 @@
+_Stocky and Sturdy, Stouts are a people made of and for craftsmanship. Every Stout alive was crafted through the combined efforts of multiple other Stouts, and have traits that reflect the material they're made of. The magic that animates them allows them to recover from injury the same way other creatures do, baring a few exceptions. This results in a people who are living, breathing works of art._
+
+_What would be considered the Dwarves of this world, Stouts - unlike their literary cousins - are cheerful and optimistic and a good touch more accepting of others, and also lack genders entirely due to the nature by which they reproduce. They are similar to their source in the fact that they still possess conservative values such as belief in a monarchy, strongly defending their borders, honoring their ancestors, and taking immense pride in their heritage._
+
 # Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
  
