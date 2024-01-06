@@ -42,6 +42,6 @@ _Those who were once experts in searching and destroying, with none able to esca
 ## Spinetail
 _Once able to fire off multiple spines with the accuracy of a lifelong archer, and with a bloodlust to match, Spinetails weren't the most dangerous, but they were the most feared, as their piercing projectiles would often find their targets through the bodies of innocents. Though their spine slinging tail has been reduced to a spear through the binding powers of the halos, they're still greatly feared amongst other peoples. Still known for their deadly tail, but now known for their adversity to eye-contact and their strong sense of drive, Many peoples are still wary of their perceived danger to others._
 
-**Size.** Spinetails are a little short at 4 to 5 feet tall, but have long, spike tipped tails that, if measured from head to tail-tip, makes them just as long as Grandcrowns.
+**Size.** Spinetails are a little short at 4 to 5 feet tall, but have long, spike tipped tails that, if measured from head to tail-tip, makes them just as long as Grandcrowns. Your size is medium.
  
 **Spine Spear.** You can make a Spine Spear attack, which is a ranged weapon attack with which you are proficient. It has a range of 15 feet and no long range, and deals 1d6+Dex piercing damage on a hit. You may make an Attack of Opportunity with this weapon against a creature that moves out of this weapon's range. The first time this attack misses each turn, you may immediately make another Spine Spear attack against the same target. You do not need a free hand to make this attack.
