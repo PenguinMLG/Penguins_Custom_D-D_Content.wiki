@@ -88,17 +88,17 @@ _Being the most common of the Stouts, Stone Stouts are the 'older brothers and s
 **Land Speed.** You can move 30 feet at haste while grounded, instead of the regular 25 feet for Stouts.
 
 **Draw From Nature.** Pick a Lesser Alph Trait from the listed options.
-* **Skittish.** You can add your proficiency bonus to your initiative rolls. Additionally, you cannot be surprised while you are conscious.
-* **Beastial Senses.** You have proficiency in the Perception skill, and you have advantage on perception checks that rely on sound or smell.
-* **Ambush Predator.** You have proficiency in the Stealth skill, and you can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, dim light, and other natural phenomena.
-* **Hasty.** You have proficiency in the Acrobatics skill. Additionally, when you're dashing, you ignore difficult terrain and are not subjected to the effects of Caltrops and Ball Bearings.
-* **Lunging Striker.** You can add 10 feet to your long jump distance and 3 feet to your high-jump distance. Additionally, if you jump at least 10 feet in a straight line immediately before making a melee attack against a creature, that attack gains a +5 bonus to it's damage if it hits.
+* **Skittish.** You can add your proficiency bonus to your initiative rolls.
+* **Beastial Senses.** You have advantage on perception checks that rely on sound or smell.
+* **Ambush Predator.** You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, dim light, and other natural phenomena.
+* **Hasty.** When you're dashing, you ignore difficult terrain and are not subjected to the effects of Caltrops and Ball Bearings.
+* **Lunging Striker.** You can make a running long jump or a running high jump without moving first.
 * **Motherly Instincts.** When an ally you can see within 60 feet of you is reduced to 0 hit points, until the end of your next turn, Your movement speed is doubled and you have resistance to damage from opportunity attacks.
-* **Cornered Ferocity.** When you are flanked, you have advantage on attacks against all creatures within 5 feet of you. This effect also triggers if you current hit points are equal to or less than your level.
-* **Bioluminescence.** You can cast the Light spell, targeting one of your body parts rather than something you touch or hold. The spell ends if you cast it again. Additionally, as an action, you can expend a hit die to cast Color Spray without expending a spell slot and without components. Constitution is your spell casting modifier for these spells.
-* **Carrion Consumer.** You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage.
+* **Cornered Ferocity.** If your current hit points are equal to or less than twice your level, you have advantage on all attack rolls.
+* **Bioluminescence.** You can cast the Light spell, targeting one of your body parts rather than something you touch or hold. The spell ends if you cast it again.
+* **Carrion Consumer.**  You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage.
 * **Water Aptitude.** You can hold your breath for up to 15 minutes, and you have a swim speed equal to your land speed.
-* **Climber.** You have proficiency in the Athletics skill. Additionally, you have a climbing speed equal to your land speed and have resistance to damage taken from falling.
+* **Climber.** You have a climbing speed equal to your land speed and have resistance to damage taken from falling.
 
 **Float.** The Dense trait does not prevent you from having a swim speed. Additionally, while partially or fully submerged in water or a similar liquid and carrying less than your drag weight, you may spend a bonus action to rise to the surface of the liquid at a rate of 60 feet per round, not sinking until the start of your next turn.
 
