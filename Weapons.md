@@ -16,8 +16,8 @@ The Dart now has the Light property.
 Currently not in use.
 * You do not add your ability modifier to damage rolls made with weapons with the Pure property.
 ## Special
-The Glaive, Halberd, and Pike now have the Special property.
-* You have disadvantage on damage rolls made with [Glaive/Halberd/Pike]'s against targets within 5 feet of you.
+The Glaive, Halberd, Lance, and Pike now have the Long property.
+* A damage value in parentheses appears with the property — the damage when the weapon is used to make an attack against a creature within 5 feet.
 ## Stealthy
 The Dagger, Sickle, and Blowgun now have the Stealthy property.
 * Missing an attack with a weapon with the Stealthy property does not reveal you if you are hidden.
