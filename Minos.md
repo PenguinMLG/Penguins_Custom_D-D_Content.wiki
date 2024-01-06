@@ -22,9 +22,9 @@
 **Languages.** You can speak, read, and write _Bovarian_ and one other common language of your choice. _Bovarian_ is the language of Minos' and is magically adjacent to the 'languages' 'spoken' by cows, oxen, goats, sheep, bison, antelope, and buffalo. Any being that learns the language can communicate simple ideas and concepts to these creatures and creatures like them, though said creatures do not have any special ability to respond.
 # Channeling Legends
 **Channel Legend.** As a bonus action, you or an ally bearing your storybook can channel the power of one of history's legends into your storybook and grant you a measure of that legend's power, picking one of the options from the following list. This feature can be used a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.
-* **Enhanced Awareness.** For the next hour, you have advantage on Perception, Investigation, and Initiative checks and cannot be surprised so long as you are conscious.
-* **Immovable Object.** For the next minute, you have advantage on Constitution and death saving throws, and when you are subjected to forced movement, you can chose to not be moved if you are conscious.
+* **Enhanced Awareness.** For the next hour, you have advantage on Perception and Investigation checks.
+* **Immovable Object.** For the next minute, when you are subjected to forced movement, you can chose to not be moved if you are conscious.
 * **Night Stalker.** For the next hour, you have Darkvision with a range of 60 feet.
-* **Undying Avatar.** You may expend any number of hit die, roll them, and regain an amount of HP equal to the number rolled plus your constitution modifier.
+* **Undying Avatar.** You may expend one of hit die, roll it, and regain an amount of HP equal to the number rolled plus your constitution modifier.
 * **Unstoppable Force.** Until the end of your next turn, you have advantage on every attack you make, difficult terrain does not cost you additional movement, and you deal twice the damage to structures and objects.
-* **Silvered Tongue.** For the next hour, you have advantage on Charisma skill checks and saving throws.
+* **Silvered Tongue.** For the next hour, you have advantage on Charisma skill checks.
