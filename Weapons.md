@@ -17,7 +17,7 @@ Currently not in use.
 * You do not add your ability modifier to damage rolls made with weapons with the Pure property.
 ## Special
 The Glaive, Halberd, and Pike now have the Special property.
-* You have disadvantage when you use a [Glaive/Halberd/Pike] to attack a target within 5 feet of you.
+* You have disadvantage on damage rolls made with [Glaive/Halberd/Pike]'s against targets within 5 feet of you.
 ## Stealthy
 The Dagger, Sickle, and Blowgun now have the Stealthy property.
 * Missing an attack with a weapon with the Stealthy property does not reveal you if you are hidden.
