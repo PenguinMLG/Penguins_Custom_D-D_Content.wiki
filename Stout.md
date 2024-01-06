@@ -91,7 +91,7 @@ _Being the most common of the Stouts, Stone Stouts are the 'older brothers and s
 * **Skittish.** You can add your proficiency bonus to your initiative rolls. Additionally, you cannot be surprised while you are conscious.
 * **Beastial Senses.** You have proficiency in the Perception skill, and you have advantage on perception checks that rely on sound or smell.
 * **Ambush Predator.** You have proficiency in the Stealth skill, and you can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, dim light, and other natural phenomena.
-* **Hasty.** YYou have proficiency in the Acrobatics skill. Additionally, when you're dashing, you ignore difficult terrain and are not subjected to the effects of Caltrops and Ball Bearings.
+* **Hasty.** You have proficiency in the Acrobatics skill. Additionally, when you're dashing, you ignore difficult terrain and are not subjected to the effects of Caltrops and Ball Bearings.
 * **Lunging Striker.** You can add 10 feet to your long jump distance and 3 feet to your high-jump distance. Additionally, if you jump at least 10 feet in a straight line immediately before making a melee attack against a creature, that attack gains a +5 bonus to it's damage if it hits.
 * **Motherly Instincts.** When an ally you can see within 60 feet of you is reduced to 0 hit points, until the end of your next turn, Your movement speed is doubled and you have resistance to damage from opportunity attacks.
 * **Cornered Ferocity.** When you are flanked, you have advantage on attacks against all creatures within 5 feet of you and you have resistance to bludgeoning, piercing, and slashing damage. This effect also triggers if you current hit points are equal to or less than your level.
