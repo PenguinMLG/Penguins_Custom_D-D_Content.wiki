@@ -24,7 +24,7 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 
 | Weapon                 | Cost  | Damage          | Weight | Properties                                            |
 |------------------------|-------|-----------------|--------|-------------------------------------------------------|
-| Simple Melee Weapons                                                                                              |
+| **Simple Melee Weapons**   |       |                 |        |                                                       |
 | Club                   | 1 sp  | 1d4 Bludgeoning | 2 lb.  | Light                                                 |
 | Dagger                 | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, stealthy, thrown (range 20/60)        |
 | Greatclub              | 2 gp  | 1d8 Bludgeoning | 10 lb. | Two-handed                                            |
@@ -35,12 +35,12 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 | Quarterstaff           | 2 sp  | 1d6 Bludgeoning | 4 lb.  | Versatile (1d8)                                       |
 | Sickle                 | 1 gp  | 1d6 Slashing    | 2 lb.  | Light, stealthy                                       |
 | Spear                  | 1 gp  | 1d6             | 3 lb.  | Thrown (range 20/60), versatile (1d8)                 |
-| Simple Ranged Weapons  |       |                 |        |                                                       |
+| **Simple Ranged Weapons**  |       |                 |        |                                                       |
 | Crossbow, light        | 25 gp | 1d8 Piercing    | 5 lb.  | Ammunition (range 80/320), loading, two-handed        |
 | Dart                   | 5 cp  | 1d4 Piercing    | ¼ lb.  | Finesse, light, thrown (range 20/60)                  |
 | Shortbow               | 25 gp | 1d6 Piercing    | 2 lb.  | Ammunition (range 80/320), finesse, two-handed        |
 | Sling                  | 1 sp  | 1d4 Bludgeoning | –      | Ammunition (range 30/120)                             |
-| Martial Melee Weapons  |       |                 |        |                                                       |
+| **Martial Melee Weapons**  |       |                 |        |                                                       |
 | Battleaxe              | 10 gp | 1d8 Slashing    | 4 lb.  | Versatile (1d10)                                      |
 | Flail                  | 10 gp | 1d8 Bludgeoning | 2 lb.  | –                                                     |
 | Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long, reach, two-handed                        |
@@ -59,7 +59,7 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 | War pick               | 5 gp  | 1d8 Piercing    | 2 lb.  | –                                                     |
 | Warhammer              | 5 gp  | 1d8 Bludgeoning | 2 lb.  | Versatile (1d10)                                      |
 | Whip                   | 2 gp  | 1d4 Slashing    | 3 lb.  | Finesse, reach                                        |
-| Martial Ranged Weapons |       |                 |        |                                                       |
+| **Martial Ranged Weapons** |       |                 |        |                                                       |
 | Blowgun                | 10 gp | 1 Piercing      | 1 lb.  | Ammunition (range 25/100), loading                    |
 | Crossbow, hand         | 75 gp | 1d6 Piercing    | 3 lb.  | Ammunition (range 30/120), light, loading             |
 | Crossbow, hand         | 50 gp | 1d10 Piercing   | 18 lb. | Ammunition (range 30/120), heavy, loading, two-handed |
