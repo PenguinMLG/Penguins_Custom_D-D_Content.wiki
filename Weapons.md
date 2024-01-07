@@ -22,8 +22,13 @@ The Glaive, Halberd, Lance, and Pike now have the Long property.
 The Dagger, Sickle, and Blowgun now have the Stealthy property.
 * Missing an attack with a weapon with the Stealthy property does not reveal you if you are hidden.
 
-+-----------------+-------+-----------------+--------+-------------------------------------------------------+
+| Month    | Savings |
+| -------- | ------- |
+| January  | $250    |
+| February | $80     |
+| March    | $420    |
 
++-----------------+-------+-----------------+--------+-------------------------------------------------------+
 | Weapon          | Cost  | Damage          | Weight | Properties                                            |
 +-----------------+-------+-----------------+--------+-------------------------------------------------------+
 | Simple Melee Weapons                                                                                       |
