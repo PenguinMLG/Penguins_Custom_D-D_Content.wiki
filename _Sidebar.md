@@ -10,6 +10,7 @@
     * [Weapons](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons)
       * [Buffs and Nerfs](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons#buffs-and-nerfs)
       * [Properties](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons#properties)
+      * [Updated Weapons Table](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons#updated-weapons-table)
   * [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
     * [Introduction](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages#introduction)
     * [Common Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages#common-languages)
