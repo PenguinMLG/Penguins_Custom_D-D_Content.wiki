@@ -22,26 +22,26 @@ The Glaive, Halberd, Lance, and Pike now have the Long property.
 The Dagger, Sickle, and Blowgun now have the Stealthy property.
 * Missing an attack with a weapon with the Stealthy property does not reveal you if you are hidden.
 
-| Weapon                 | Cost  | Damage          | Weight | Properties                                            |
-|------------------------|-------|-----------------|--------|-------------------------------------------------------|
-| `Simple Melee Weapons`   |       |                 |        |                                                       |
-| Club                   | 1 sp  | 1d4 Bludgeoning | 2 lb.  | Light                                                 |
-| Dagger                 | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, stealthy, thrown (range 20/60)        |
-| Greatclub              | 2 gp  | 1d8 Bludgeoning | 10 lb. | Two-handed                                            |
-| handaxe                | 5 gp  | 1d6 Slashing    | 2 lb.  | Light, thrown (range 20/60)                           |
-| Javelin                | 5 sp  | 1d6 Piercing    | 2 lb.  | Thrown (range 30/120)                                 |
-| Light Hammer           | 2 gp  | 1d6 Bludgeoning | 2 lb.  | Light, thrown (range 20/60)                           |
-| Mace                   | 5 gp  | 1d6 Bludgeoning | 4 lb.  | –                                                     |
-| Quarterstaff           | 2 sp  | 1d6 Bludgeoning | 4 lb.  | Versatile (1d8)                                       |
-| Sickle                 | 1 gp  | 1d6 Slashing    | 2 lb.  | Light, stealthy                                       |
-| Spear                  | 1 gp  | 1d6             | 3 lb.  | Thrown (range 20/60), versatile (1d8)                 |
-| `Simple Ranged Weapons`  |       |                 |        |                                                       |
-| Crossbow, light        | 25 gp | 1d8 Piercing    | 5 lb.  | Ammunition (range 80/320), loading, two-handed        |
-| Dart                   | 5 cp  | 1d4 Piercing    | ¼ lb.  | Finesse, light, thrown (range 20/60)                  |
-| Shortbow               | 25 gp | 1d6 Piercing    | 2 lb.  | Ammunition (range 80/320), finesse, two-handed        |
-| Sling                  | 1 sp  | 1d4 Bludgeoning | –      | Ammunition (range 30/120)                             |
-| `Martial Melee Weapons`  |       |                 |        |                                                       |
-| Battleaxe              | 10 gp | 1d8 Slashing    | 4 lb.  | Versatile (1d10)                                      |
+| Weapon                  | Cost  | Damage          | Weight | Properties                                            |
+|-------------------------|-------|-----------------|--------|-------------------------------------------------------|
+| `Simple Melee Weapons`    |       |                 |        |                                                       |
+| Club                    | 1 sp  | 1d4 Bludgeoning | 2 lb.  | Light                                                 |
+| Dagger                  | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, stealthy, thrown (range 20/60)        |
+| Greatclub               | 2 gp  | 1d8 Bludgeoning | 10 lb. | Two-handed                                            |
+| handaxe                 | 5 gp  | 1d6 Slashing    | 2 lb.  | Light, thrown (range 20/60)                           |
+| Javelin                 | 5 sp  | 1d6 Piercing    | 2 lb.  | Thrown (range 30/120)                                 |
+| Light Hammer            | 2 gp  | 1d6 Bludgeoning | 2 lb.  | Light, thrown (range 20/60)                           |
+| Mace                    | 5 gp  | 1d6 Bludgeoning | 4 lb.  | –                                                     |
+| Quarterstaff            | 2 sp  | 1d6 Bludgeoning | 4 lb.  | Versatile (1d8)                                       |
+| Sickle                  | 1 gp  | 1d6 Slashing    | 2 lb.  | Light, stealthy                                       |
+| Spear                   | 1 gp  | 1d6             | 3 lb.  | Thrown (range 20/60), versatile (1d8)                 |
+| `Simple Ranged Weapons`   |       |                 |        |                                                       |
+| Crossbow, light         | 25 gp | 1d8 Piercing    | 5 lb.  | Ammunition (range 80/320), loading, two-handed        |
+| Dart                    | 5 cp  | 1d4 Piercing    | ¼ lb.  | Finesse, light, thrown (range 20/60)                  |
+| Shortbow                | 25 gp | 1d6 Piercing    | 2 lb.  | Ammunition (range 80/320), finesse, two-handed        |
+| Sling                   | 1 sp  | 1d4 Bludgeoning | –      | Ammunition (range 30/120)                             |
+| `Martial Melee Weapons`   |       |                 |        |                                                       |
+| Battleaxe               | 10 gp | 1d8 Slashing    | 4 lb.  | Versatile (1d10)                                      |
 | Flail                  | 10 gp | 1d8 Bludgeoning | 2 lb.  | –                                                     |
 | Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long, reach, two-handed                        |
 | Greataxe               | 30 gp | 1d12 Slashing   | 7 lb.  | Heavy, two-handed                                     |
