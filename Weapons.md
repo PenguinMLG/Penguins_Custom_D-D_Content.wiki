@@ -23,6 +23,7 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 * Missing an attack with a weapon with the Stealthy property does not reveal you if you are hidden.
 
 +-----------------+-------+-----------------+--------+-------------------------------------------------------+
+
 | Weapon          | Cost  | Damage          | Weight | Properties                                            |
 +-----------------+-------+-----------------+--------+-------------------------------------------------------+
 | Simple Melee Weapons                                                                                       |
