@@ -24,7 +24,7 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 
 | Weapon                 | Cost  | Damage          | Weight | Properties                                            |
 |------------------------|-------|-----------------|--------|-------------------------------------------------------|
-| Simple Melee Weapons                                                                                              |
+### Simple Melee Weapons                                                                                              
 | Club                   | 1 sp  | 1d4 Bludgeoning | 2 lb.  | Light                                                 |
 | Dagger                 | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, stealthy, thrown (range 20/60)        |
 | Greatclub              | 2 gp  | 1d8 Bludgeoning | 10 lb. | Two-handed                                            |
