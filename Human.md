@@ -1,10 +1,10 @@
 # Attributes
  
-**Age.** Humans were considered to be adults some time after their early 20s. According to official records, the longest a human ever lived was a little more a century.
+**Age.** Humans are considered to be adults some time after their early 20s. According to official records, the longest a human ever lived was a little more a century.
  
 **Creature Type.** You are a Humanoid with a sub-type of Human.
  
-**Size.** Adult Humans were about 4 feet to 7 feet tall, and weighed anywhere between 130 to 400 pounds. Your size is Medium.
+**Size.** Adult Humans are about 4 feet to 7 feet tall, and weigh anywhere between 130 to 400 pounds. Your size is Medium.
  
 **Land Speed.** You can move 30 feet at haste while grounded.
  
@@ -15,16 +15,16 @@
 **Languages.** You can speak, read, and write _Sapalan_ and one other common language of your choice.
 
 # Sub-Lineages
-Preface: These sub-lineages are a representation of skillsets and serve only for player identification purposes. There are no visual differences between any of the Sub-Lingeages.
+Preface: These sub-lineages are a representation of skillsets and serve only for player identification purposes. There are no visual differences between any of the Sub-Lineages.
 
 ## Arcanist
-_Some Humans, through immense practice, develop a tenuous connection to the arcane, and while not necessarily able to wield magic in the traditional sense, are able to use their own life force to power a small subset of spells. They are often recruited into some form of special service for their country or nation, or end up as powerful allies to nobles._
+_Some Humans, through immense practice, develop a tenuous connection to the arcane, and while not necessarily able to wield magic in the traditional sense, are able to use their own life force to power a small subset of spells. When the human continent was still around, these magically gifted people were often recruited for military service. In current times, they must use their powers to their own ends._
 
 **Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
 
 **Arcanist Cantrip.** Choose a cantrip from any classes' spell list. You can cast that cantrip at will without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
-**Arcanist Spell.** Choose two first level spells from any classes' spell list (they need not be form the same list). You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
+**Arcanist Spell.** Choose two first level spells from any classes' spell list (they need not be from the same list). You can expend a Hit Die to cast that spell at the 1st level without material, verbal, or somatic components. Intelligence, Wisdom, or Charisma is your spellcasting ability for this cantrip (choose when you select this Sub-Lineage).
 
 ## Generalists
 _Generalists are those who learn to ply their hand to many trades, and lack flashy magic or excessive capability at a small set of skills. That is not to say that they are weak or worthless. Generalists are greater than the sum of their parts, and are able to do just about anything in a passable - if not particularly impressive or exemplary - manner._
