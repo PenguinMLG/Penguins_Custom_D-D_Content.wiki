@@ -45,7 +45,7 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 | `Martial Melee`        |       |                 |        |                                                       |
 | Battleaxe              | 10 gp | 1d8 Slashing    | 4 lb.  | Versatile (1d10)                                      |
 | Flail                  | 10 gp | 1d8 Bludgeoning | 2 lb.  | –                                                     |
-| Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long (1d8, reach, two-handed                        |
+| Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long (1d8), reach, two-handed                        |
 | Greataxe               | 30 gp | 1d12 Slashing   | 7 lb.  | Heavy, two-handed                                     |
 | Greatsword             | 50 gp | 2d6 Slashing    | 6 lb.  | Heavy, two-handed                                     |
 | Halberd                | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long (1d8), reach, two-handed                        |
