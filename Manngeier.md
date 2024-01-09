@@ -20,7 +20,5 @@ _Manngeiers are born of a child's fear of the dark, and exist to torment future 
 **Grim Visage.** Your naturally unsettling appearance makes unnerving people something you are innately skilled at. You are proficient in the Intimidation skill.
  
 **Grim Flight.** Thanks to your wings, you have a flying speed equal to your land speed. You can't use this flying speed if you're wearing medium or heavy armor (other than a shield), if you're encumbered, or if you have a creature or structure within 5 feet of you. While you are aloft, you have advantage on intimidation skill checks.
-
-**Soul Bond.** Due to the nature of your creation, you draw a small portion of life force from the being who's fear created you (called a host). You instinctually use that life force to strengthen your own body. So long as your host is alive and within 500 feet of you, you have advantage on death saving throws.
  
 **Languages.** You can speak _Geiergesprach_ and one extra language of your choice. _Geiergesprach_ does not possess a written form, but a Manngeier can learn to read and write at the same time it learns another language, if it so choses. _Geiergersparach_ is an aggressive, monotone, and grim sounding language. Many Manngeiers speak other languages in the same way.
