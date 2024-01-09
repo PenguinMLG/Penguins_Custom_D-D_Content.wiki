@@ -45,15 +45,15 @@ The Dagger, Sickle, and Blowgun now have the Stealthy property.
 | `Martial Melee`        |       |                 |        |                                                       |
 | Battleaxe              | 10 gp | 1d8 Slashing    | 4 lb.  | Versatile (1d10)                                      |
 | Flail                  | 10 gp | 1d8 Bludgeoning | 2 lb.  | –                                                     |
-| Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long, reach, two-handed                        |
+| Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long (1d8, reach, two-handed                        |
 | Greataxe               | 30 gp | 1d12 Slashing   | 7 lb.  | Heavy, two-handed                                     |
 | Greatsword             | 50 gp | 2d6 Slashing    | 6 lb.  | Heavy, two-handed                                     |
-| Halberd                | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long, reach, two-handed                        |
-| Lance                  | 10 gp | 1d12 Piercing   | 6 lb.  | Long, reach, special                                  |
+| Halberd                | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, long (1d8), reach, two-handed                        |
+| Lance                  | 10 gp | 1d12 Piercing   | 6 lb.  | Long (1d8), reach, special                                  |
 | Longsword              | 15 gp | 1d8 Slashing    | 3 lb.  | Versatile (1d10)                                      |
 | Maul                   | 10 gp | 2d6 Bludgeoning | 6 lb.  | Heavy, two-handed                                     |
 | Morningstar            | 15 gp | 1d8 Piercing    | 4 lb.  | –                                                     |
-| Pike                   | 5 gp  | 1d10 Slashing   | 18 lb. | Heavy, long, reach, two-handed                        |
+| Pike                   | 5 gp  | 1d10 Slashing   | 18 lb. | Heavy, long (1d8), reach, two-handed                        |
 | Rapier                 | 25 gp | 1d8 Piercing    | 2 lb.  | Finesse                                               |
 | Scimitar               | 25 gp | 1d6 Slashing    | 3 lb.  | Finesse, Light                                        |
 | Shortsword             | 10 gp | 1d6 Piercing    | 2 lb.  | Finesse, Light                                        |
