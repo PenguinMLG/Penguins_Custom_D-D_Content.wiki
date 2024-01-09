@@ -4,7 +4,7 @@
     * [Expanded Combat Rules](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules)
       * [Halting](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#halting)
       * [Hanging Moment](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#hanging-moment)
-      * [Halting](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#halting)
+      * [Hidden Death Saves](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#hidden-death-saves)
       * [Regenerating Resources](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#regenerating-resources)
     * [Lingering Wounds](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lingering-Wounds)
     * [Weapons](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Weapons)
