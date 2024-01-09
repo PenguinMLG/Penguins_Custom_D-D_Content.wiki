@@ -3,7 +3,6 @@ _Covered in shiny black feathers the color of oil, possessing a hooked beak and 
 _Manngeiers are born of a child's fear of the dark, and exist to torment future legendary figures and stop them from achieving their destinies. However, due to the intervention of the trickster god L'mau, the goals of their progenitor god, Nachtpirscher, were subverted, and their intentions twisted into the inverse. Manngeiers, instead of wanting to torment and consume their host, now wish for their host to be safe and healthy._
 
 
-
 # Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
  
@@ -20,5 +19,7 @@ _Manngeiers are born of a child's fear of the dark, and exist to torment future 
 **Grim Visage.** Your naturally unsettling appearance makes unnerving people something you are innately skilled at. You are proficient in the Intimidation skill.
  
 **Grim Flight.** Thanks to your wings, you have a flying speed equal to your land speed. You can't use this flying speed if you're wearing medium or heavy armor (other than a shield), if you're encumbered, or if you have a creature or structure within 5 feet of you. While you are aloft, you have advantage on intimidation skill checks.
+
+**Host** The nature of your creation revolves around a humanoid feeling immense fear of the dark. While your original creation was to torment this being, you now feel differently about them, ranging from apathy to parental love to responsibility. Work with the GM to decide on who your host is, how you feel about them, and their current condition, are they a hero or a villain, or perhaps they're simply common folk? Are they an NPC, or are they another player's character? Are they still alive, or is this Manngeier short for the world? Regardless of your answers, you always know the exact direction of and distance to your host, wether they are still alive or not.
  
 **Languages.** You can speak _Geiergesprach_ and one extra language of your choice. _Geiergesprach_ does not possess a written form, but a Manngeier can learn to read and write at the same time it learns another language, if it so choses. _Geiergersparach_ is an aggressive, monotone, and grim sounding language. Many Manngeiers speak other languages in the same way.
