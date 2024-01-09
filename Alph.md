@@ -31,7 +31,7 @@
 * **Hasty.** You are agile and quick, and surefooted to boot. When you're dashing, you ignore difficult terrain and are not subjected to the effects of Caltrops and Ball Bearings.
 * **Lunging Striker.** You're wound like a spring and can leap into an attack with great force. You can make a running long jump or a running high jump without moving first.
 * **Motherly Instincts.** The instincts of mother nature still course through your veins. When an ally you can see within 60 feet of you is reduced to 0 hit points, until the end of your next turn, Your movement speed is doubled and you have resistance to damage from opportunity attacks.
-* **Cornered Ferocity.** You still possess the grim determination of a cornered animal. if your current hit points are equal to or less than twice your level, you have advantage on all attack rolls.
+* **Cornered Ferocity.** You still possess the grim determination of a cornered animal. if your current hit points are equal to or less than your level, you have advantage on all attack rolls.
 * **Bioluminescence.** You used to be able to luminesce, and that trait has carried over to your new form. You can cast the Light spell, targeting one of your body parts rather than something you touch or hold. The spell ends if you cast it again.
 * **Low-Light Vision.** Your eyes are adapted to seeing in the shadows, even in this new form. You can see in dim light within 60 feet of you as if it were bright light.
 * **Carrion Consumer.** Though you likely don't partake of it anymore, your time as a forager gave you an iron gut. You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage.
