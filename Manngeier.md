@@ -18,7 +18,7 @@ _Manngeiers are born of a child's fear of the dark, and exist to torment future 
  
 **Grim Visage.** Your naturally unsettling appearance makes unnerving people something you are innately skilled at. You are proficient in the Intimidation skill.
  
-**Grim Flight.** Thanks to your wings, you have a flying speed equal to your land speed. You can't use this flying speed if you're wearing medium or heavy armor (other than a shield), if you're encumbered, or if you have a creature or structure within 5 feet of you. While you are aloft, you have advantage on intimidation skill checks.
+**Grim Flight.** You have a pair of massive black feathered wings that sprout from your upper or lower back. Thanks to your wings, you have a flying speed equal to your land speed. You can't use this flying speed if you're wearing medium or heavy armor (other than a shield), if you're encumbered, or if you have a creature or structure within 5 feet of you. While you are aloft, you have advantage on intimidation skill checks.
 
 **Host.** The nature of your creation revolves around a humanoid feeling immense fear of the dark. While your original creation was to torment this being, you now feel differently about them, ranging from apathy to parental love to responsibility. Work with the GM to decide on who your host is, how you feel about them, and their current condition, are they a hero or a villain, or perhaps they're simply common folk? Are they an NPC, or are they another player's character? Are they still alive, or is this Manngeier short for the world? Regardless of your answers, you always know the exact direction of and distance to your host, wether they are still alive or not.
  
