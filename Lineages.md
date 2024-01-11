@@ -25,7 +25,7 @@ _Manngeiers are born of a child's fear of the dark, and exist to torment future 
 
 _Hulking behemoths of muscle, fur, and horns, one would not be faulted for thinking these folk to be dangerous beasts to be feared, but under the layers of strength and shag and keratin is the soul of an artist and storyteller. Literally written into being by their tribemates, Minos' are destined to travel out into the world, and record the story of their life, before returning to their ancestral home to pass on and leave a story for their progeny._
  
-_As such, a Minos' most prized possession is their storybook, which contains a recollection of their life so far. Each Minos' soul is actually contained in their storybook, and as such that loose their book are often wracked with guilt and sorrow, dying not long after if their book is not found or restored. For this reason, a Minos will guard it's storybook with it's life, and for someone to be trusted with the responsibility of safeguarding a storybook for a Minos is the same to them as literally placing their life in that person's care._
+_As such, a Minos' most prized possession is their storybook, which contains a recollection of their life so far. Each Minos' soul is actually contained in their storybook, and as such, those that loose their book are often wracked with guilt and sorrow, dying not long after if their book is not found or restored. For this reason, a Minos will guard it's storybook with it's life, and for someone to be trusted with the responsibility of safeguarding a storybook for a Minos is the same to them as literally placing their life in that person's care._
 ***
 ## [Stout](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Stout)
 
