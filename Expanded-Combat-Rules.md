@@ -8,17 +8,15 @@ Whenever a creature is pushed off a ledge, it does not fall unless it is not gro
 Death saves are made in secret, only known to the GM and the Player controlling the dying PC.
 
 ## Regenerating Resources
-Whenever a PC rolls a critical hit or kills a creature of suitable challenge (GM's discretion) that PC may replenish a single unit of one of the following resources (If that PC has any missing):
+Whenever a PC rolls a critical hit or kills a creature of suitable challenge (GM's discretion) that PC may replenish a one of the following resources by the amount listed, up to their maximum:
 ### Barbarian
-* Rage
+* 1 Rage
 ### Bard
-* Bardic Inspiration
+* 1 Bardic Inspiration
 ### Fighter
-* Second Wind
-* Superiority Die
-* Arcane Shot
-* Fighting Spirit
+* 1 Second Wind
+* 2 Superiority Die
+* 2 Arcane Shot
+* 1 Fighting Spirit
 ### Monk
-* Ki
-### Ranger
-* Favored Foe
+* 3 Ki
