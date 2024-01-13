@@ -6,7 +6,7 @@ While not enforced with any rules, what your character carries is an extension o
 ### **Weight**
 * Whenever you carry an amount of weight greater than 5 times your Strength score, you are considered to be Encumbered. While Encumbered your speed is reduced by 10 feet.
 * Whenever you carry an amount of weight greater than 10 times your Strength score, your Encumbered condition is replaced with Heavily Encumbered. While Heavily Encumbered your speed is reduced by 20 feet, and you have disadvantage on both Strength and Dexterity skill checks and saving throws.
-* For each size category beyond Medium, double both limits. For a tiny or smaller creature, the limits are 3 and 6, respectively.
+* For each size category beyond Medium, double both limits. For all creatures sized below small, the limits are 3 and 6, respectively.
 
 ### **Armor Strength Requirement**
 Ignore the strength column of the Armor table when determining how an armor effects your speed.
