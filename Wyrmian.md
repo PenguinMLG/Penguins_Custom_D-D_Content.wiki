@@ -1,5 +1,5 @@
 # Attributes
-**Ability Score Increase.** You increase one Ability Score by 2, or increase two different Ability Scores by 1.
+**Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
  
 **Age.** Wyrmians mature at the same rate as humans did, but stop aging soon after reaching 30, only starting again after 100 years, at which point they start to age very rapidly and pass not long after 110 years old at the absolute latest.
  
