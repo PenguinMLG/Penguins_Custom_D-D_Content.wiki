@@ -81,7 +81,7 @@ As a devotee of Barly, your pursuit of knowledge and artistry has been suitably 
 You can cast _Tongues_ with this trait, requiring no material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Intelligence is your spellcasting ability for this spell. When cast this way, the spell lasts for a number of hours equal to double your intelligence modifier (minimum of two hours), instead of one hour. This magical ability does not enable you to teach languages you don't know, nor does it allow you to teach a language you do know to a creature that you don't share at least one language with.
 
 ### Piety 25+ | Giver of Knowledge
-You can cast _Leomund's Secret Chest_ with this trait. You can't do so again until you finish a long rest. When you first achieve this level of Piety, Barley will grant the material components needed to you. The materials will not be provided again, even if you drop below this piety level and re-attain it. If your Piety to Barly falls below this level, the spell continues to function as normal, but you will be unable to recall the chest until you re-attain this level.
+You can cast _Secret Chest_ with this trait. You can't do so again until you finish a long rest. When you first achieve this level of Piety, Barley will grant the material components needed to you. The materials will not be provided again, even if you drop below this piety level and re-attain it. If your Piety to Barly falls below this level, the spell continues to function as normal, but you will be unable to recall the chest until you re-attain this level.
 
 ### Piety 50+ | Champion of Discovery
 You can increase your Intelligence or Charisma score by 2 and also increase your maximum for that score by 2.
