@@ -131,7 +131,7 @@ Your piety score to Luminia decreases if you diminish Luminia’s influence in t
 * Disrupt the tranquility and silence of a peaceful night.
 
 ### Piety 3+ | Observer of the Night
-As a devotee of Luminia, you understand and embrace the sanctity of the night. You can call on her favor to cast _Silence_ with this trait a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell. when cast this way, instead of choosing a target, the spell is centered on you, and moves with you.
+As a devotee of Luminia, you understand and embrace the sanctity of the night. You can call on her favor to cast _Pass without Trace_ with this trait a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell.
 
 ### Piety 10+ | Keeper of the Night
 Whenever another creature within 60 feet of you would fail a Constitution save, you use your reaction to add your Wisdom modifier to the roll, potentially turning a failure into a success. You can use this trait a number of times equal to your Wisdom modifier, and regain all expended uses when you finish a long rest.
