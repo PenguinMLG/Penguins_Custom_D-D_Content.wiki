@@ -28,4 +28,3 @@
 * **Undying Avatar.** You may expend one hit die, roll it, and regain an amount of HP equal to the number rolled plus your constitution modifier.
 * **Unstoppable Force.** Until the end of your next turn, Your land-speed is increased by 10, difficult terrain does not cost you additional movement, and you deal twice the damage to structures and objects.
 * **Silvered Tongue.** For the next hour, you have advantage on Charisma skill checks.
-* **Self Sacrifice.** You may expend one hit die, roll it, and lose an amount of HP equal to the number rolled minus your constitution modifier (minimum 1). If you do, you may roll a d4 and regain a spell slot of a level equal to or lower than the number rolled.
