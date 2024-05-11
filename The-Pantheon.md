@@ -122,7 +122,7 @@ qwertyqwertyqwerty
 ## Piety
 You increase your piety score to Luminia when you honor her or travel by:
 * Protect travelers from the dangers of the night.
-* Slay a nocturnal monstrosity or similarly deadly creature.
+* Successfully slay a nocturnal monstrosity or similarly deadly creature.
 * Uncover a secret, such as a crypt, passageway, or hidden compartment.
 
 Your piety score to Luminia decreases if you diminish Luminia’s influence in the world, impede her work, or make the nighttime more dangerous by:
