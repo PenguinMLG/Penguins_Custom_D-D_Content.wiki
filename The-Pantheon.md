@@ -115,6 +115,34 @@ You can cast _Invisibility_ with this trait at will, requiring no verbal, somati
 You can increase your Dexterity or Charisma score by 2 and also increase your maximum for that score by 2.
 ***
 
+# Luminia, the Night Guide
+## Biography
+qwertyqwertyqwerty
+
+## Piety
+You increase your piety score to Luminia when you honor her or travel by:
+* Protect travelers from the dangers of the night.
+* Slay a nocturnal monstrosity or similarly deadly creature.
+* Uncover a secret, such as a crypt, passageway, or hidden compartment.
+
+Your piety score to Luminia decreases if you diminish Luminia’s influence in the world, impede her work, or make the nighttime more dangerous by:
+* Turning away those who seek guidance or shelter from you.
+* Ignore an obvious danger to travelers that you could reasonably remove.
+* Disrupt the tranquility and silence of a peaceful night.
+
+### Piety 3+ | Observer of the Night
+As a devotee of Luminia, you understand and embrace the sanctity of the night. You can call on her favor to cast _Silence_ with this trait a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest. Wisdom is your spellcasting ability for this spell. when cast this way, instead of choosing a target, the spell is centered on you, moves with you, and only effects yourself and willing creatures in range.
+
+### Piety 10+ | Keeper of the Night
+Whenever another creature within 60 feet of you would fail a Constitution save, you use your reaction to add your Wisdom modifier to the roll, potentially turning a failure into a success. You can use this trait a number of times equal to your Wisdom modifier, and regain all expended uses when you finish a long rest.
+
+### Piety 25+ | Defender of the Night
+You no longer need to sleep, and magic cannot put you to sleep. To gain the benefits of a long rest, you can spend all 8 hours doing light activity, such as keeping watch, chopping wood, or tending a fire. Whenever you begin a long rest, you may choose a number of willing creatures within 15 feet (including yourself), up to your Wisdom modifier. Until the end of the long rest (through natural means or by being woken up) and for one round after, those creatures are immune to the Charmed and Frightened conditions, have resistance to all damage, and cannot be possessed. 
+
+### Piety 50+ | Night Guide
+You can increase your Constitution or Wisdom score by 2 and also increase your maximum for that score by 2.
+***
+
 # ???
 ## Biography
 qwertyqwertyqwerty
