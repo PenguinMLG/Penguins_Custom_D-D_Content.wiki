@@ -1,7 +1,7 @@
 wordswordswordswordswords (ever notice that 'words' back to back can look like 'sword')  
 ***
 
-# Selenarion, God of the Scale
+# Selenarion, Scalekeeper
 ## Biography
 qwertyqwertyqwerty
 
@@ -29,7 +29,7 @@ As a bonus action, you can call on Selenarion’s blessing, gaining the followin
 You can increase your Wisdom or Intelligence score by 2 and also increase your maximum for that score by 2.
 ***
 
-# Aviara, Goddess of Plumage
+# Aviara, the Feathered One
 ## Biography
 qwertyqwertyqwerty
 
@@ -59,7 +59,7 @@ You can cast _Divination_ with this trait, a number of times equal to your Wisdo
 You can increase your Wisdom or Charisma score by 2 and also increase your maximum for that score by 2.
 ***
 
-# Barly, God of Discovery
+# Barly, Discovery's Genesis
 ## Biography
 qwertyqwertyqwerty
 
@@ -85,6 +85,34 @@ You can cast _Leomund's Secret Chest_ with this trait. You can't do so again unt
 
 ### Piety 50+ | Champion of Discovery
 You can increase your Intelligence or Charisma score by 2 and also increase your maximum for that score by 2.
+***
+
+# Nachtpirscher, the Great Terror
+## Biography
+qwertyqwertyqwerty
+
+## Piety
+You increase your piety score to Nachtpirscher when you honor her or terror by:
+* Discover someone else's phobia.
+* Inflict the frightened condition on another creature.
+
+Your piety score to Nachtpirscher decreases if you diminish the influence of terror in the world, impede her work, or abate fear by:
+* Being friendly towards a Manngeier (This triggers only once for each individual Manngeier).
+* Casting Calm Emotions, or otherwise ending the frightened condition on another.
+* Casting the Dream spell without attempting to cause the recipient to have nightmares.
+
+### Piety 3+ | Initiate of Terror
+As a devotee of Nachtpirscher, you've learned to channel your inner horror. You can call on her favor to cast _Cause Fear_ with this trait a number of times equal to your Charisma modifier (minimum of once). You regain all expended uses when you finish a long rest. Charisma is your spellcasting ability for this spell.
+
+### Piety 10+ | Disciple of Terror
+You can cast _Dream_ with this trait, requiring no material components. Once you cast the spell in this way, you can't do so again until you finish a long rest. Charisma is your spellcasting ability for this spell. When cast this way, you must be the messenger, you must make your appearance monstrous and terrifying to the target, and the target has disadvantage on it's save against this spell. If the creature you've caused nightmares in dies from exhaustion within 24 hours of having the nightmare, your piety to Nachtpirscher increases by 5.
+
+
+### Piety 25+ | Master of Terror
+You can cast _Invisibility_ with this trait at will, requiring no verbal, somatic, or material components. When cast this way, you must immediately use your action on subsequent turns to sustain the spell, otherwise the spell immediately ends.
+
+### Piety 50+ | Avatar of Terror
+You can increase your Dexterity or Charisma score by 2 and also increase your maximum for that score by 2.
 ***
 
 # ???
