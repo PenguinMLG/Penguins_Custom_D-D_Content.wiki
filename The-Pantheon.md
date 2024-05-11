@@ -3,7 +3,7 @@ wordswordswordswordswords (ever notice that 'words' back to back can look like '
 
 # Selenarion, Scalekeeper
 ## Biography
-qwertyqwertyqwerty
+Called the Scalekeeper, the Formless Force of Fairness, or the Rightmaker, Selenarion is an androgynous, formless energy that does it's best to keep the universe in balance. Like it's followers, it understands that this mission is doomed to fail for eternity, yet it still works in pursuit of both literal and spiritual equilibrium for all things. It's followers, called, Weights, Measures, or occasionally Selenarionites, dedicate themselves to seeing both sides of an argument, not as an excuse to remain neutral, but to take the side they feel is the most fair. Selenarion does not contribute to the Creationing, opting to let it's peers create the creatures they want without it's influence, for reasons not fully understood.
 
 ## Piety
 You increase your piety score to Selenarion when you honor it or the scales by:
@@ -29,17 +29,17 @@ As a bonus action, you can call on Selenarion’s blessing, gaining the followin
 You can increase your Wisdom or Intelligence score by 2 and also increase your maximum for that score by 2.
 ***
 
-# Aviara, the Feathered One
+# Elster, the Eye that Finds
 ## Biography
-qwertyqwertyqwerty
+Referred to as the Magpie, V, or the Eye that Finds, Elster is a birdlike being of short stature who represents foresight, council, and of course, birds, a type of creature she broke the rules of the Creationing to bring into existence in her own image and without most of the other god's input, aside from that of her sister goddess. Elster particularly hates Nachtpirscher for trying to create the Manngeiers with L'mau, and by extension does not care for L'mau either. Her followers, referred to as Seers, the Feathered, or Elsterites, are often oracles, strategists, advisors to leaders, or even leaders themselves. While they share their goddess's hatred for Nachtpirscher and actively seek the destruction of her followers, they are mostly apathetic towards L'mau, most likely because his intervention saved the Manngeiers, and by extension, many of the world's current heroes.
 
 ## Piety
-You increase your piety score to Aviara when you honor her or birds by:
+You increase your piety score to Elster when you honor her or birds by:
 * Caring for a nest of birds for an extended period of time.
 * Offering helpful guidance to another whom requests it.
 * Wearing feathers to show your devotion to Aviara.  
 
-Your piety score to Aviara decreases if you diminish Aviara’s influence in the world, impede her work, or harm birds by:
+Your piety score to Elster decreases if you diminish Aviara’s influence in the world, impede her work, or harm birds by:
 * Killing, eating, plucking the feathers of, or otherwise harming birds or their eggs.
 * Falsifying a vision or divination.
 * Selling feathers or divinations.
