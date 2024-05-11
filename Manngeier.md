@@ -15,6 +15,8 @@ _Manngeiers are born of a child's fear of the dark, and exist to torment future 
 **Land Speed.** You can move 30 feet at haste while grounded.
  
 **Carrion Consumer.** You body is designed for consumption of exclusively dead and decaying meat. You are immune to disease, have advantage on saving throws against being poisoned, and have resistance to poison damage. However, if you eat anything other than meat or bones, you become poisoned for 2d4 hour(s).
+
+**Darkvision.** Due to your origin as a stalking monster in the night, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
  
 **Grim Visage.** Your naturally unsettling appearance makes unnerving people something you are innately skilled at. You are proficient in the Intimidation skill.
  
