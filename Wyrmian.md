@@ -27,18 +27,21 @@ _Small in stature, but great in hunger, Gyremaws are voracious eaters that once 
 **Size.** Gyremaws are small forms with massive appetites, between 2-and-a-half and 3 feet tall. Your size is small.
  
 **Bite.** You can make a Bite attack, which is a melee weapon attack with which you are proficient. It deals 1d4+Str piercing damage on a hit. Once on each of your turns when you attack with a bite using the Attack action, you can make one additional bite attack as part of the same action. You do not need a free hand to make this attack.
+
 ## Iridescent
 _Once walking silhouettes of light, Iridecents are now comparatively shadows of their former selves. Once able to fire beams of radiant destruction with complete disregard, now that they bear halos around their chest, Iridecents must burn their own life energy to use the same power they once wielded so nonchalantly. Now known for their stiff posture, gloomy disposition, but absolute confidence in their friends, Iridecents are the ones that cheer the loudest for anyone but themselves._
 
 **Size.** Iridecents are fairly average in build, bearing the strongest resemblance to their human ancestors. Your size is medium.
  
-**Ray of Chroma.** As an action, you can fire off a beam of Chromatic light from your chest in a 20 foot line. Expend a number of hit die up to your proficency bonus, roll them, double the result, then each creature within that line must make a Dexterity saving throw (DC = 8 + your Constitution modifier + your proficiency bonus), taking radiant damage equal to the result on a failed save, or half that amount on a success.
+**Ray of Chroma.** As an action, you can fire off a beam of Chromatic light from your chest in a line that is 20 foot long and 5 foot wide. Expend a Hit Die, then, each creature within that line must make a Dexterity saving throw (DC = 8 + your Constitution modifier + your proficiency bonus), taking radiant damage equal to three rolls of the expended Hit Die die on a failed save, or half as much damage on a successful one.
+
 ## Resonant
 _Those who were once experts in searching and destroying, with none able to escape their pinpoint hearing, are now nearly a blind people. Bearing halos around their ears, and with the cloudy eyes that were always a result of their connection to the Resonant Greatwyrm, their ability to find is not reduced in accuracy, but in scope. Now known for their glasses with thick lenses, analytical minds, and quiet speech, Resonants have had had the least trouble integrating themselves into other communities, as they were the least destructive of their people._
 
 **Size.** Resonants are pretty close to average, if a bit taller at 6 to 7 feet tall. Your size is medium.
  
-**Soundvision.** So long as you are not deafened, you have blindsight out to a range of 60 feet. However, your regular vision is reduced to the same distance. Beyond this range you are effectively blind.
+**Soundvision.** So long as you are not deafened, you have blindsight out to a range of 60 feet. Within that range, you can effectively see anything that isn't behind total cover, even if you're blinded or in darkness. Moreover, you can see an invisible creature within that range, unless the creature successfully hides from you. However, your regular vision is reduced to 120 feet, and beyond this range you are effectively blind.
+
 ## Spinetail
 _Once able to fire off multiple spines with the accuracy of a lifelong archer, and with a bloodlust to match, Spinetails weren't the most dangerous, but they were the most feared, as their piercing projectiles would often find their targets through the bodies of innocents. Though their spine slinging tail has been reduced to a spear through the binding powers of the halos, they're still greatly feared amongst other peoples. Still known for their deadly tail, but now known for their adversity to eye-contact and their strong sense of drive, Many peoples are still wary of their perceived danger to others._
 
