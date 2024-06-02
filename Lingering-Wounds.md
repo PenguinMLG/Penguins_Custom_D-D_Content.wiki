@@ -21,3 +21,7 @@ The most relevant player for that creature rolls on the Lingering Wounds table, 
 |16-17     |Major Scars          |This wound is purely cosmetic. This wound can be healed by the spell Regenerate. |
 |18-19     |Broken Arm           |You are unable to us the injured arm to preform any common tasks, such as attacking with a two-handed weapon, holding a shield, or opening a door. This wound can be healed after 1 straight month of proper recovery treatment by someone with medical training (+5 or greater in the Medicine Skill), or as described with the spell Regenerate. If healed through non-magical means, it must be in a cast for the full duration of the recovery period.
 |20        |Lose an Arm or Hand  |You are unable to use the lost limb to preform any common tasks, such as attacking with a two-handed weapon, holding a shield, or opening a door. This wound can be healed by the spell Regenerate. |
+
+Record your injuries, where you were wounded, and how you you got them. Even a scar has a story behind it. "How does the injury affect your character?" "How do they deal with it?" "Have they come to accept it or are they working to undo it?" You should consider questions like these and come up with some answers. Your character is likely to care about these injuries quite a bit.
+
+While there are some debilitating results on this table, they are highly statistically unlikely, and additionally much less punishing than the originally suggested effects on the Lingering Injuries table in the DMG.
