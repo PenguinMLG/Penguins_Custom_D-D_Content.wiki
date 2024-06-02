@@ -15,7 +15,7 @@ The Dart now has the Light property.
 ## Pure
 Currently not in use.
 * You do not add your ability modifier to damage rolls made with weapons with the Pure property.
-## Special
+## Long
 The Glaive, Halberd, Lance, and Pike now have the Long property.
 * A damage value in parentheses appears with the property — the damage when the weapon is used to make an attack against a creature within 5 feet.
 ## Stealthy
