@@ -12,7 +12,7 @@ The most relevant player for that creature rolls on the Lingering Wounds table, 
 
 |1d8+1d12  |Result| Effects|
 |----------|---------------------|-----------------------------------------------------------------------|
-|2         |Lose an Eye          |Blinded if no eyes remain. This wound can be healed by the spell Regenerate. |
+|2         |Lose an Eye          |You are blinded if you have no remaining eyes. This wound can be healed by the spell Regenerate. |
 |3         |Lose a Leg or a Foot |You must have prosthetic to replace the lost part, or suffer the effects of the prone condition. Additionally, your Jump distance halved for each instance of leg injury you are suffering. This wound can be healed by the spell Regenerate. |
 |4-7       |Broken Leg           |You must have a cast on this wound, or suffer the effects of the prone condition. Additionally, your jump distance is halved for each instance of leg injury you are suffering. This wound can be healed after 1 straight month of proper recovery treatment by someone with medical training (+5 or greater in the Medicine Skill), or as described with the spell Regenerate. |
 |8-11      |Minor Bruises        |This wound is purely cosmetic, and will naturally heal after 1 week, or as described with the spell Regenerate. |
