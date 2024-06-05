@@ -7,7 +7,7 @@ Sometimes, during a journey, a character is exposed to great danger, and only su
 * Is reduced to zero hit points
 * Is hit by an attack while at 0 hit points
 
-The most relevant player (Controlling Player if a Character, Attacking Player if affected creature isn't a player, otherwise GM) for that creature rolls on the Lingering Wounds table, with the creature suffering the result. A single attack can trigger multiple rolls, if it meets multiple bullets (I.E. a critical hit that reduces a creature to zero hit points would result in two rolls on the table).
+The most relevant player (Controlling Player if a affected creature is a Player Character, Attacking Player if affected creature isn't a Player Character, otherwise GM) for that creature rolls on the Lingering Wounds table, with the creature suffering the result. A single attack can trigger multiple rolls, if it meets multiple bullets (I.E. a critical hit that reduces a creature to zero hit points would result in two rolls on the table).
 
 |1d8+1d12  |Result| Effects|
 |----------|---------------------|-----------------------------------------------------------------------|
