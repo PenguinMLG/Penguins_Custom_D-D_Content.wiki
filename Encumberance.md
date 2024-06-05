@@ -8,7 +8,7 @@ Instead of using a complex weight system, all items that are carried but not wor
 * A single item off the adventuring gear list is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs.
 * A single weapon, shield, artisan tool kit, or instrument is each worth 1 bulk.
 * A set of armor is worth 1 bulk, plus an additional bulk for every 20 pounds it weights
-* A creature is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs. Everything it's carrying is added to it's bulk cost, meaning that often times unconscious allies must either have their packs removed and items redistributed before transport, or be dragged along the ground.
+* A creature is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs. the bulk of the items it's carrying are added to it's bulk cost, meaning that often times unconscious allies must either have their packs removed and items redistributed before transport, or be dragged along the ground.
 * A magic item is always worth at least 1 bulk, as the care needed when transporting them makes them substantially more difficult to carry than their mundane counterparts, even if they would normally be considered a trinket.
 
 Trinkets do not count against your bulk, unless the GM rules otherwise.
