@@ -5,8 +5,7 @@ While not enforced with any rules, what your character carries is an extension o
 Instead of using a complex weight system, all items that are carried but not worn are considered Bulk. You can carry a number of Bulky items equal to 10 or your strength score, whichever is higher. If your size is large or if you benefit from the Powerful Build feature, your Bulk Capacity is doubled as usual. While using the bulk system, ignore the Strength column of the Armor table. Bulky items include:
 
 * An extra coin pouch that can store 1 to 1000 coins of one specific type is each worth 1 bulk. (Your first 1000 copper pieces, silver pieces, gold pieces, and platinum pieces each do not require extra pouches and are not counted against your maximum bulk.)
-* A single item off the adventuring gear list is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs.
-* A single weapon, shield, artisan tool kit, or instrument is each worth 1 bulk.
+* A single piece of adventuring gear, weapon, shield, tool kit, or instrument is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs.
 * A set of armor is worth 1 bulk, plus an additional bulk for every 20 pounds it weights
 * A creature is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs. the bulk of the items it's carrying are added to it's bulk cost, meaning that often times unconscious allies must either have their packs removed and items redistributed before transport, or be dragged along the ground.
 * A magic item is always worth at least 1 bulk, as the care needed when transporting them makes them substantially more difficult to carry than their mundane counterparts, even if they would normally be considered a trinket.
