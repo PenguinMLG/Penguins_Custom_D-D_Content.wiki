@@ -9,6 +9,9 @@ Sometimes, during a journey, a character is exposed to great danger, and only su
 
 The most relevant player (Controlling Player if a affected creature is a Player Character, Attacking Player if affected creature isn't a Player Character, otherwise GM) for that creature rolls on the Lingering Wounds table, with the creature suffering the result. A single attack can trigger multiple rolls, if it meets multiple bullets (I.E. a critical hit that reduces a creature to zero hit points would result in two rolls on the table).
 
+|2d10     |Result |Effects |
+|2 or 20  |lose an Arm           | |
+
 |1d8+1d12  |Result| Effects|
 |----------|---------------------|-----------------------------------------------------------------------|
 |2         |Lose an Eye          |You are blinded if you have no remaining eyes. This wound can be healed by the spell Regenerate. |
