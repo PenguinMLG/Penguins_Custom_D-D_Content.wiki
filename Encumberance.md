@@ -10,6 +10,6 @@ Instead of using a complex weight system, all items that are carried or worn are
 * A creature is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs. the bulk of the items it's carrying are added to it's bulk cost, meaning that often times unconscious allies must either have their packs removed and items redistributed before transport, or be dragged along the ground.
 * A magic item is always worth at least 1 bulk, as the care needed when transporting them makes them substantially more difficult to carry than their mundane counterparts, even if they would normally be considered a trinket.
 
-Nonmagical trinkets, a single nonmagical backpack, a single nonmagical quiver, your first 100 coins, do not count against your bulk.
+Nonmagical trinkets, a single nonmagical backpack, a single nonmagical quiver, case, or pouch, your first 100 coins, do not count against your bulk.
 
 A creature can choose to carry more than it's strength would normally allow, at the cost of some mobility. A creature carrying up to 5 more bulk than it's capacity has all of it's speeds reduced by 10 each. If a creature tries to carry an amount of bulk equal to 6 or more than it's capacity but less than double it's capacity, it is forced to push or drag the excess bulk, its speed is reduced to 5 while it's doing so, and it is unable to use any speed other than it's land speed. If a creature tries to carry an amount of bulk equal to or more than double it's capacity, it outright fails to move the excess bulk.
