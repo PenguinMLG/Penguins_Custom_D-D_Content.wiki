@@ -4,3 +4,4 @@ While not enforced with any rules, what your character carries is an extension o
 ## Bulk
 Instead of using a complex weight system, all items are carried as Bulk. A creature can carry a number of Bulky items equal to their strength score, With larger creatures doubling the maximum amount of items they can carry, as usual. Bulky items include:
  * Heavy trinkets, such as bars of gold, intricately carved hammers, and thick tomes. Each of these would count for one bulk.
+* Gun
