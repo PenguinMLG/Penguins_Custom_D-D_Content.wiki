@@ -5,8 +5,7 @@ Sometimes, during a journey, a character is exposed to great danger, and only su
 * Suffers a critical hit
 * Suffers a single instance of damage equal to or greater than half their hit point maximum
 * Is reduced to zero hit points
-* Fails a death save
-* Is hit by an attack while in the dying state
+* Is hit by an attack while at 0 hit points
 
 The most relevant player for that creature rolls on the Lingering Wounds table, with the creature suffering the result. A single attack can trigger multiple rolls, if it meets multiple bullets (I.E. a critical hit that reduces a creature to zero hit points would result in two rolls on the table).
 
