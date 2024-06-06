@@ -18,4 +18,4 @@ Known by a swath of names, including (but certainly not limited to) the Spark, D
 
 It's followers, referred to as Learners, Blue Guides, or Barlyites, are often researchers, teachers, trainers, artists, and inventors of all variety. Much like their god, they often bring about new or old knowledge that might've been better left unknown, and also much like their god, many would rather further knowledge at any cost than intentionally reobfuscate it.
 
-Barly has a complicated Creations history, with the Storm Sons all but confirmed, and the Slinowar heavily suspected of being it's doing as well.
+Barly has a controversial Creations history, with the Storm Children all but confirmed, but the Slinowar (A lineage that many consider to have been created without care) heavily suspected of being it's doing as well.
