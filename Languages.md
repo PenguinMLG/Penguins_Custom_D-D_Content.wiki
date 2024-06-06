@@ -26,7 +26,7 @@ _Cruish_ has no special properties.
 _Fell_ is inaudible to all creatures not within 5 feet of the speaker, and the verbal components of spells cannot be fulfilled when speaking this language.
 
 ## _Frostnat_
-* Language of the Storm Fathers
+* Language of the Storm Children
 
 _Frostnat_ has no special properties.
 
