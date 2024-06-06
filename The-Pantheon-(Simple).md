@@ -19,3 +19,11 @@ Known by a swath of names, including (but certainly not limited to) the Spark, D
 It's followers, referred to as Learners, Blue Guides, or Barlyites, are often researchers, teachers, trainers, artists, and inventors of all variety. Much like their god, they often bring about new or old knowledge that might've been better left unknown, and also much like their god, many would rather further knowledge at any cost than intentionally reobfuscate it.
 
 Barly has a controversial Creations history, with the Storm Children all but confirmed, but the Slinowar (A lineage that many consider to have been created without care) heavily suspected of being it's doing as well.
+
+
+# Nachtpirscher, the Great Terror
+When she is spoken of, it is only ever in whispers, and only ever in the single title she accepts; the Great Terror. Dedicated to Nightmares, Fear, and Despair, Nachtpirscher's only goal it to sow as much sorrow as possible. She knows that she is hated, that when people speak of her, others recoil, and she loves it.
+
+Her followers, referred to exclusively as Shadewalkers, often worship her in pursuit of personal power, because of alien worldviews, or in the foolish assumption that she wouldn't prey on her own followers. She doesn't mind and isn't picky when it comes to followers, due to the fact that her followers are often the targets of Elsterite aggression and thus in short supply at all times.
+
+Nachtpirscher's known creations amount to little more than the first species of Bird and Manngeiers, though one can look upon many of the foul monstrosities out in the wilds and reasonably assume that their creation was less godless than initially thought.
