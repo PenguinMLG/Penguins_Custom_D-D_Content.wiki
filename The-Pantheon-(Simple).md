@@ -4,7 +4,7 @@ It's followers, called, Weights, Measures, or occasionally Selenarionites, dedic
 Selenarion does not contribute to the Creationing, opting to let it's peers create the creatures they want without it's influence, for reasons not fully understood.
 
 # Elster, the Eye that Finds
-Referred to as the Magpie, V, or the Eye that Finds, Elster is a avianlike being of short stature who represents foresight, council, and of course, birds, a species she brought into existence with the help of her sister goddess, Nachtpirscher, back before they became enemies due to Nachtpirscher creating the Manngeiers with L'mau, terrifying facsimiles of birds and humans created with the intent to sow fear and chaos. 
+Referred to as the Magpie, V, or the Eye that Finds, Elster is a avianlike being of short stature who represents foresight, council, and of course, birds, a species she brought into existence with the help of her sister goddess, Nachtpirscher, back before they became enemies. The source of said emnity being Nachtpirscher creating the Manngeiers with L'mau, terrifying facsimiles of Elster's beloved birds, created with the intent to sow fear and chaos. 
 Her followers, referred to as Seers, the Feathered, or Elsterites, are often oracles, strategists, advisors to leaders, or even leaders themselves, and many of them are Manngeiers, worshiping Elster specifically to get back at their creator. While they share their goddess's hatred for Nachtpirscher and actively seek the destruction of her followers, they are mostly apathetic towards L'mau, most likely because his intervention saved the Manngeiers from their primary creator's cruel machinations, and by extension, many of the world's heroes, leaders, and legends.
 
 # Barly, Discovery's Genesis
