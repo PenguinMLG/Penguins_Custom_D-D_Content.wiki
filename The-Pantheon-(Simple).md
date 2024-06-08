@@ -27,3 +27,7 @@ When she is spoken of, it is only ever in whispers, and only ever in the single 
 Her followers, referred to exclusively as Shadewalkers, often worship her in pursuit of personal power, because of alien worldviews, or in the foolish assumption that she wouldn't prey on her own followers. She doesn't mind and isn't picky when it comes to followers, due to the fact that her followers are often the targets of Elsterite aggression and thus in short supply at all times.
 
 Nachtpirscher's known creations amount to little more than the first species of Bird and Manngeiers, though one can look upon many of the foul monstrosities out in the wilds and reasonably assume that their creation was less godless than initially thought.
+
+# Luminia, the Night Guide
+
+# L'mau, 
