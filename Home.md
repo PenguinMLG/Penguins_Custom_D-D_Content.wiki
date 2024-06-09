@@ -3,8 +3,8 @@
 ## [Class Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Class-Changes)
 Various edits to the rules of classes and sub-classes.
 
-## [Combat Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
-A series of changes to the core D&D 5e combat system.
+## [Gameplay Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
+A series of changes to the core D&D 5e systems.
 
 ## [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
 A list of the common and exotic languages of the land.
