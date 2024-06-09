@@ -14,4 +14,4 @@ A series of entries for each higher power exerting influence on the Shardlands.
 ## [Travel](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Travel)
 
 ## [World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
-The physical locations in the Shardlands. This section is not, can not, and will never be truly complete.
+The physical locations in the Shardlands. This section is not, can not, and never will be truly complete.
