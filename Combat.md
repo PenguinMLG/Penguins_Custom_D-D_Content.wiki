@@ -52,8 +52,8 @@ If you take any damage while you have 0 hit points, you gain two points of doom.
 | `Martial Ranged`       |       |                 |        |                                                       |
 | Blowgun                | 10 gp | 1 Piercing      | 1 lb.  | Ammunition (range 25/100), loading, stealthy          |
 | Crossbow, hand         | 75 gp | 1d6 Piercing    | 3 lb.  | Ammunition (range 30/120), light, loading             |
-| Crossbow, hand         | 50 gp | 1d10 Piercing   | 18 lb. | Ammunition (range 30/120), heavy, loading, two-handed |
+| Crossbow, Heavy        | 50 gp | 1d10 Piercing   | 18 lb. | Ammunition (range 30/120), heavy, loading, two-handed |
 | Longbow                | 50 gp | 1d8 Piercing    | 2 lb.  | Ammunition (range 30/120), finesse, heavy, two-handed |
 | net                    | 1 gp  | –               | 3 lb.  | Finesse, special, thrown (range 5/15)                 |
 
-Stealthy. Missing an attack with a stealthy weapon does not reveal you to your target if you were hidden.
+**Stealthy.** Missing an attack with a stealthy weapon does not reveal you to your target if you were hidden from them when you made the attack.
