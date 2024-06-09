@@ -10,16 +10,50 @@ A creature within 5 feet of you can take multiple actions while you're Dying to 
 
 If you take any damage while you have 0 hit points, you gain two points of doom. If the damage is from a critical hit, you gain four points instead. In both cases, if you were Stable, you no longer are. If the damage equals or exceeds your hit point maximum, you suffer instant death.
 
-## Regenerating Resources
-Whenever a PC rolls a critical hit or kills a creature of suitable challenge (GM's discretion) that PC may replenish a one of the following resources by the amount listed, up to their maximum:
-### Barbarian
-* 1 Rage
-### Bard
-* 1 Bardic Inspiration
-### Fighter
-* 1 Second Wind
-* 2 Superiority Die
-* 2 Arcane Shot
-* 1 Fighting Spirit
-### Monk
-* 3 Ki
+# Updated Weapons Table
+
+| Weapon                 | Cost  | Damage          | Weight | Properties                                            |
+|------------------------|-------|-----------------|--------|-------------------------------------------------------|
+| `Simple Melee`         |       |                 |        |                                                       |
+| Club                   | 1 sp  | 1d4 Bludgeoning | 2 lb.  | Light                                                 |
+| Dagger                 | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, stealthy, thrown (range 20/60)        |
+| Greatclub              | 2 gp  | 1d8 Bludgeoning | 10 lb. | Two-handed                                            |
+| handaxe                | 5 gp  | 1d6 Slashing    | 2 lb.  | Light, thrown (range 20/60)                           |
+| Javelin                | 5 sp  | 1d6 Piercing    | 2 lb.  | Thrown (range 30/120)                                 |
+| Light Hammer           | 2 gp  | 1d4 Bludgeoning | 2 lb.  | Light, thrown (range 20/60)                           |
+| Mace                   | 5 gp  | 1d6 Bludgeoning | 4 lb.  | –                                                     |
+| Quarterstaff           | 2 sp  | 1d6 Bludgeoning | 4 lb.  | Versatile (1d8)                                       |
+| Sickle                 | 1 gp  | 1d4 Slashing    | 2 lb.  | Light                                                 |
+| Spear                  | 1 gp  | 1d6             | 3 lb.  | Thrown (range 20/60), versatile (1d8)                 |
+| `Simple Ranged`        |       |                 |        |                                                       |
+| Crossbow, light        | 25 gp | 1d8 Piercing    | 5 lb.  | Ammunition (range 80/320), loading, two-handed        |
+| Dart                   | 5 cp  | 1d4 Piercing    | ¼ lb.  | Thrown (range 20/60), Stealthy                        |
+| Shortbow               | 25 gp | 1d6 Piercing    | 2 lb.  | Ammunition (range 80/320), finesse, two-handed        |
+| Sling                  | 1 sp  | 1d4 Bludgeoning | –      | Ammunition (range 30/120)                             |
+| `Martial Melee`        |       |                 |        |                                                       |
+| Battleaxe              | 10 gp | 1d8 Slashing    | 4 lb.  | Versatile (1d10)                                      |
+| Flail                  | 10 gp | 1d8 Bludgeoning | 2 lb.  | –                                                     |
+| Glaive                 | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, reach, two-handed                              |
+| Greataxe               | 30 gp | 1d12 Slashing   | 7 lb.  | Heavy, two-handed                                     |
+| Greatsword             | 50 gp | 2d6 Slashing    | 6 lb.  | Heavy, two-handed                                     |
+| Halberd                | 20 gp | 1d10 Slashing   | 6 lb.  | Heavy, reach, two-handed                              |
+| Lance                  | 10 gp | 1d12 Piercing   | 6 lb.  | reach, special                                        |
+| Longsword              | 15 gp | 1d8 Slashing    | 3 lb.  | Versatile (1d10)                                      |
+| Maul                   | 10 gp | 2d6 Bludgeoning | 6 lb.  | Heavy, two-handed                                     |
+| Morningstar            | 15 gp | 1d8 Piercing    | 4 lb.  | –                                                     |
+| Pike                   | 5 gp  | 1d10 Slashing   | 18 lb. | Heavy, reach, two-handed                              |
+| Rapier                 | 25 gp | 1d8 Piercing    | 2 lb.  | Finesse                                               |
+| Scimitar               | 25 gp | 1d6 Slashing    | 3 lb.  | Finesse, Light                                        |
+| Shortsword             | 10 gp | 1d6 Piercing    | 2 lb.  | Finesse, Light                                        |
+| Trident                | 5 gp  | 1d6 Piercing    | 4 lb.  | Thrown (range 20/60), versatile (1d8)                 |
+| War pick               | 5 gp  | 1d8 Piercing    | 2 lb.  | –                                                     |
+| Warhammer              | 5 gp  | 1d8 Bludgeoning | 2 lb.  | Versatile (1d10)                                      |
+| Whip                   | 2 gp  | 1d4 Slashing    | 3 lb.  | Finesse, reach                                        |
+| `Martial Ranged`       |       |                 |        |                                                       |
+| Blowgun                | 10 gp | 1 Piercing      | 1 lb.  | Ammunition (range 25/100), loading, stealthy          |
+| Crossbow, hand         | 75 gp | 1d6 Piercing    | 3 lb.  | Ammunition (range 30/120), light, loading             |
+| Crossbow, hand         | 50 gp | 1d10 Piercing   | 18 lb. | Ammunition (range 30/120), heavy, loading, two-handed |
+| Longbow                | 50 gp | 1d8 Piercing    | 2 lb.  | Ammunition (range 30/120), finesse, heavy, two-handed |
+| net                    | 1 gp  | –               | 3 lb.  | Finesse, special, thrown (range 5/15)                 |
+
+Stealthy. Missing an attack with a stealthy weapon does not reveal you to your target if you were hidden.
