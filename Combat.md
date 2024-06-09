@@ -10,13 +10,13 @@ A creature within 5 feet of you can take multiple actions while you're Dying to 
 
 If you take any damage while you have 0 hit points, you gain two points of doom. If the damage is from a critical hit, you gain four points instead. In both cases, if you were Stable, you no longer are. If the damage equals or exceeds your hit point maximum, you suffer instant death.
 
-# Updated Weapons Table
+## Updated Weapons Table
 
 | Weapon                 | Cost  | Damage          | Weight | Properties                                            |
 |------------------------|-------|-----------------|--------|-------------------------------------------------------|
 | `Simple Melee`         |       |                 |        |                                                       |
 | Club                   | 1 sp  | 1d4 Bludgeoning | 2 lb.  | Light                                                 |
-| Dagger                 | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, stealthy, thrown (range 20/60)        |
+| Dagger                 | 2 gp  | 1d4 Piercing    | 1 lb.  | Finesse, light, thrown (range 20/60)                  |
 | Greatclub              | 2 gp  | 1d8 Bludgeoning | 10 lb. | Two-handed                                            |
 | handaxe                | 5 gp  | 1d6 Slashing    | 2 lb.  | Light, thrown (range 20/60)                           |
 | Javelin                | 5 sp  | 1d6 Piercing    | 2 lb.  | Thrown (range 30/120)                                 |
@@ -27,7 +27,7 @@ If you take any damage while you have 0 hit points, you gain two points of doom.
 | Spear                  | 1 gp  | 1d6             | 3 lb.  | Thrown (range 20/60), versatile (1d8)                 |
 | `Simple Ranged`        |       |                 |        |                                                       |
 | Crossbow, light        | 25 gp | 1d8 Piercing    | 5 lb.  | Ammunition (range 80/320), loading, two-handed        |
-| Dart                   | 5 cp  | 1d4 Piercing    | ¼ lb.  | Thrown (range 20/60), Stealthy                        |
+| Dart                   | 5 cp  | 1d4 Piercing    | ¼ lb.  | Thrown (range 20/60)                                  |
 | Shortbow               | 25 gp | 1d6 Piercing    | 2 lb.  | Ammunition (range 80/320), finesse, two-handed        |
 | Sling                  | 1 sp  | 1d4 Bludgeoning | –      | Ammunition (range 30/120)                             |
 | `Martial Melee`        |       |                 |        |                                                       |
@@ -50,10 +50,8 @@ If you take any damage while you have 0 hit points, you gain two points of doom.
 | Warhammer              | 5 gp  | 1d8 Bludgeoning | 2 lb.  | Versatile (1d10)                                      |
 | Whip                   | 2 gp  | 1d4 Slashing    | 3 lb.  | Finesse, reach                                        |
 | `Martial Ranged`       |       |                 |        |                                                       |
-| Blowgun                | 10 gp | 1 Piercing      | 1 lb.  | Ammunition (range 25/100), loading, stealthy          |
+| Blowgun                | 10 gp | 1 Piercing      | 1 lb.  | Ammunition (range 25/100), loading,                   |
 | Crossbow, hand         | 75 gp | 1d6 Piercing    | 3 lb.  | Ammunition (range 30/120), light, loading             |
 | Crossbow, Heavy        | 50 gp | 1d10 Piercing   | 18 lb. | Ammunition (range 30/120), heavy, loading, two-handed |
 | Longbow                | 50 gp | 1d8 Piercing    | 2 lb.  | Ammunition (range 30/120), finesse, heavy, two-handed |
 | net                    | 1 gp  | –               | 3 lb.  | Finesse, special, thrown (range 5/15)                 |
-
-**Stealthy.** Missing an attack with a stealthy weapon does not reveal you to your target if you were hidden from them when you made the attack.
