@@ -1,3 +1,5 @@
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+
 _Long thought extinct, humans continue to survive against all odds, or in spite of them, perhaps. Marked by their ability to adapt an environment to themselves rather than themselves to the environment, for their (comparatively) high rate of reproduction, and backed by a determination to live no matter what, humans will likely continue to live on long after all other sapient beings think them gone._
 
 _In other settings, humans are marked by being the default option, and often sets itself apart by being the race that mixes with other races to create half-bloods. This setting makes them one of the exotic choices for a character and sets them apart by highlighting the different ways that each human might grow, even though they are much more alike one another than the other Lineages._
