@@ -12,5 +12,5 @@ A list of the common and exotic languages of the land.
 ## [Lineages (Races)](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
 A collection of Lineages meant to be balanced compared to each other and to fit the world lore. They are not meant to be balanced for use in games with other 'racial options' available.
 
-## [World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Additional-Features)
+## [World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
 Facets of the world, it's pantheon, and it's lands.
