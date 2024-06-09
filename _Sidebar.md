@@ -45,5 +45,5 @@
       * [Attributes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Wyrmian#attributes)
       * [Sub-Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Wyrmian#sub-lineages)
   * [Additional Features](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Additional-Features)
-    * [The Pantheon](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/The-Pantheon)
+    * [The Pantheon](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/The-Pantheon-(Simple))
     * [Encumbrance](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Encumberance)
