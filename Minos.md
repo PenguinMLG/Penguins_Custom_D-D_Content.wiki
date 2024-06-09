@@ -1,3 +1,5 @@
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+
 # Attributes
 **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1.
  
@@ -28,3 +30,5 @@
 * **Undying Avatar.** You may expend one hit die, roll it, and regain an amount of HP equal to the number rolled plus your constitution modifier.
 * **Unstoppable Force.** Until the end of your next turn, Your land-speed is increased by 10, difficult terrain does not cost you additional movement, and you deal twice the damage to structures and objects.
 * **Silvered Tongue.** For the next hour, you have advantage on Charisma skill checks.
+
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
