@@ -1,12 +1,6 @@
 # Welcome to Penguin's custom D&D content wiki!
 
-## [Gameplay Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
-A series of changes to the core D&D 5e systems.
-
-## [World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
-Facets of the world, it's pantheon, and it's lands.
-
-
+## [Combat](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
 
 ## [Languages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Languages)
 A list of the Common and Exotic languages spoken in the Shardlands.
@@ -16,3 +10,8 @@ A collection of the Lineages found on the Shardlands that players can choose fro
 
 ## [Pantheon](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/The-Pantheon)
 A series of entries for each higher power exerting influence on the Shardlands.
+
+## [Travel](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Travel)
+
+## [World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
+Facets of the world, it's pantheon, and it's lands.
