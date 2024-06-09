@@ -47,3 +47,5 @@ _Savants are masters of a specific craft or skill, and are extremely talented. S
 **Tool Proficiency.** You gain proficiency with one artisan tool, gaming set, or musical instrument, of your choice, or you gain proficiency with either land vehicles, sea vehicles, or sky vehicles.
 
 **Feat.** You gain one Feat of your choice.
+
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
