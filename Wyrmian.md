@@ -1,3 +1,9 @@
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+
+_Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the blood and lost parts of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled._
+
+_Many Wyrmians seek out permission to perform the ultimate rite of passage, The Recovery; return to their ancestral home, and retrieve discard pieces of their warring gods, so that when those pieces shape into new Wyrmians they can have their binding halos put on and be saved from forced conscription into an endless war._
+
 # Attributes
 **Ability Score Increase.** You increase one Ability Score by 2 and another different Ability Score by 1, or increase three different Ability Scores by 1.
  
@@ -48,3 +54,5 @@ _Once able to fire off multiple spines with the accuracy of a lifelong archer, a
 **Size.** Spinetails are a little short at 4 to 5 feet tall, but have long, spike tipped tails that, if measured from head to tail-tip, makes them just as long as Grandcrowns. Your size is medium.
  
 **Spine Spear.** You can make a Spine Spear attack, which is a ranged weapon attack with which you are proficient. It has a range of 10 feet and no long range, and deals 1d6+Dex piercing damage on a hit. You may make an Attack of Opportunity with this weapon against a creature that moves out of this weapon's range. The first time this attack misses each turn, you may immediately make another Spine Spear attack against the same target. You do not need a free hand to make this attack.
+
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
