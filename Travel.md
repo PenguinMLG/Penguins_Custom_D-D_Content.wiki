@@ -16,4 +16,8 @@ You can carry non-magical trinkets, a single non-magical backpack, a single non-
 
 You can push, drag, or lift an amount of bulk up to twice your bulk capacity (20 or twice your strength score, whichever is greater). While pushing or dragging bulk in excess of your bulk capacity, your land speed drops to 5 feet and you are unable to use any other speeds.
 
-Magic storage items can store 1 bulk worth of items, plus 1 additional bulk for every 20 pounds it can store. For example, the highly sought after Handy Haversack can store 2 bulk in each side pocket, and 5 in the main pocket, and the mythical Bag of Holding can store 26 bulk worth of items in it's nearly bottomless space.
+Magic containers can store 1 bulk worth of items, plus 1 additional bulk for every 20 pounds they can store. For example, the highly sought after Handy Haversack can store 2 bulk in each side pocket, and 5 in the main pocket, and the mythical Bag of Holding can store 26 bulk worth of items in it's nearly bottomless space.
+
+
+
+[Back to Gameplay](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
