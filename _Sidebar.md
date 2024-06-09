@@ -5,7 +5,7 @@
       * [Halting](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#Halting)
       * [Doom](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#Doom)
       * [Lingering Wounds](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#Lingering-Wounds)
-      * [Updated Weapons Table](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#updated-weapons-table)
+      * [Updated Weapons Table](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#Updated-weapons-table)
     * [Travel](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Travel)
       * [Storage](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Travel#Storage)
       * [Bulk](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Travel#Bulk)
