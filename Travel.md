@@ -10,9 +10,9 @@ Instead of using a complex weight system, all items that are carried or worn are
 * A single item off the adventuring gear list (excluding those without weights), a weapon (and it's sheath), a shield, a tool kit, or an instrument are each worth 1 bulk, plus 1 additional bulk for every 20 pounds they weigh.
 * A set of armor is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weights.
 * A creature is worth 1 bulk, plus 1 additional bulk for every 20 pounds it weighs. the bulk of the items it's carrying are added to it's bulk cost, meaning that often times unconscious allies must either have their packs removed and items redistributed before transport, or be dragged along the ground.
-* A magic item is worth at least 1 bulk, as the care needed when transporting them makes them substantially more difficult to carry than their mundane counterparts, even if they would normally be considered a trinket.
+* A magic item is always worth at least 1 bulk, as the care needed when transporting them makes them substantially more difficult to carry than their mundane counterparts, even if they would normally be considered a trinket.
 
-You can carry nonmagical trinkets, a single backpack, a single quiver, case, or pouch, your first 100 coins, and the clothes you are wearing without counting them against your bulk capacity.
+You can carry non-magical trinkets, a single non-magical backpack, a single non-magical quiver, case, or pouch, your first 100 coins, and the clothes you are wearing without counting them against your bulk capacity.
 
 You can push, drag, or lift an amount of bulk up to twice your bulk capacity (20 or twice your strength score, whichever is greater). While pushing or dragging bulk in excess of your bulk capacity, your land speed drops to 5 feet and you are unable to use any other speeds.
 
