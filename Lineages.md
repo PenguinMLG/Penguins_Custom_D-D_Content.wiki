@@ -1,7 +1,8 @@
 [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
 
 
-From biped birdfolk to pottery people, from walking storms to whirring constructs that think, the Shardlands is home to a diverse array of lineages, each originating from different gods and with differing beliefs. 
+From biped birdfolk to pottery people, from walking storms to whirring constructs that think, the Shardlands is home to a diverse array of lineages, each originating from different gods and with differing beliefs. Below are entries containing details about each of the currently playable lineages. There are plans to add more, but for now, this is what is available.
+
 ***
 ## [Alph](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Alph)
 
