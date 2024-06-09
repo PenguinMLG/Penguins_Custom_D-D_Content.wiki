@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
 
-# F###rom 
 
+From biped birdfolk to pottery people, from walking storms to whirring constructs that think, the Shardlands is home to a diverse array of lineages, each originating from different gods and with differing beliefs. 
 ***
 ## [Alph](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Alph)
 
@@ -35,8 +35,8 @@ _What would be considered the Dwarves of this world, Stouts - unlike their liter
 ***
 ## [Wyrmian](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Wyrmian)
 
-_Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the worship of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled._
+_Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the blood and lost parts of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled._
 
-_[second paragraph about Wyrmians goes here]_
+_Many Wyrmians seek out permission to perform the ultimate rite of passage, The Recovery; return to their ancestral home, and retrieve discard pieces of their warring gods, so that when those pieces shape into new Wyrmians they can have their binding halos put on and be saved from forced conscription into an endless war._
 
 [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
