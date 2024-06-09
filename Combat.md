@@ -1,4 +1,4 @@
-[Back to Gameplay](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
+[Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
 
 ## Halting
 At the start of combat, and on initiative count 0, you may choose to halt your turn. If you do, pick an ally with an initiative count lower than yours, and set your initiative count to one less than theirs.
@@ -81,4 +81,4 @@ While there are some debilitating results on this table, they are highly statist
 | Longbow                | 50 gp | 1d8 Piercing    | 2 lb.  | Ammunition (range 30/120), finesse, heavy, two-handed |
 | net                    | 1 gp  | –               | 3 lb.  | Finesse, special, thrown (range 5/15)                 |
 
-[Back to Gameplay](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
+[Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
