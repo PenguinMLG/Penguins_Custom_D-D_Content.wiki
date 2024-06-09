@@ -1,3 +1,5 @@
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
+
 _Stocky and Sturdy, Stouts are a people made of and for craftsmanship. Every Stout alive was crafted through the combined efforts of multiple other Stouts, and have traits that reflect the material they're made of. The magic that animates them allows them to recover from injury the same way other creatures do, baring a few exceptions. This results in a people who are living, breathing works of art._
 
 _What would be considered the Dwarves of this world, Stouts - unlike their literary cousins - are cheerful and optimistic and a good touch more accepting of others, and also lack genders entirely due to the nature by which they reproduce. They are similar to their source in the fact that they still possess conservative values such as belief in a monarchy, strongly defending their borders, honoring their ancestors, and taking immense pride in their heritage._
@@ -103,3 +105,5 @@ _Embracing the role nature has in life, Wood Stouts enjoy the call of birds, the
 **Float.** The Dense trait does not prevent you from having a swim speed. Additionally, while partially or fully submerged in water or a similar liquid and carrying less than your drag weight, you may spend a bonus action to rise to the surface of the liquid at a rate of 60 feet per round, not sinking until the start of your next turn.
 
 **Tool Proficiency.** You gain proficiency with woodcarver's tools.
+
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
