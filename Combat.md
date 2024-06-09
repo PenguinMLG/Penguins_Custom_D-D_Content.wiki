@@ -10,6 +10,31 @@ A creature within 5 feet of you can take multiple actions while you're Dying to 
 
 If you take any damage while you have 0 hit points, you gain two points of doom. If the damage is from a critical hit, you gain four points instead. In both cases, if you were Stable, you no longer are. If the damage equals or exceeds your hit point maximum, you suffer instant death.
 
+## Lingering Wounds
+
+Sometimes, during a journey, a character is exposed to great danger, and only survives narrowly. In these situations, coming away without any lasting injury is unrealistic. Whenever a creature:
+
+* Suffers a critical hit
+* Suffers a single instance of damage equal to or greater than half their hit point maximum
+* Is reduced to zero hit points
+* Is hit by an attack while at 0 hit points
+
+The most relevant player (Controlling Player if a affected creature is a Player Character, Attacking Player if affected creature isn't a Player Character, otherwise GM) for that creature rolls on the Lingering Wounds table, with the creature suffering the result. A single attack can trigger multiple rolls, if it meets multiple bullets (I.E. a critical hit that reduces a creature to zero hit points would result in two rolls on the table).
+
+|d100           |Statistical Odds  |Result               |Effects |
+|---------------|------------------|---------------------|--------|
+|1              |1% Chance         |Permanent Arm Injury |Your arm has been severely damaged. You decide the nature of the injury. It might now have a nub for a hand, be unresponsive to to commands to move, or even be removed at the shoulder. No matter what form this injury takes, it won't heal naturally, and you suffer the following penalties: You are unable to use the limb to preform any common tasks, such as attacking with a two-handed weapon, holding a shield, opening a door, or casting a spell with a somatic component. This wound can be healed by the spell Regenerate. |
+|2              |1% Chance         |Permanent Leg Injury |Your leg has been severely damaged. You decide the nature of the injury. It might now be stiff at the knee, be unresponsive to commands to move, it might even be completely removed from your body, replaced with a peg that doesn't quite do the job as well as your old leg did. No matter what form this injury takes, it won't heal naturally, and you suffer the following penalties: You must have prosthetic to replace any missing parts of the leg, or suffer the effects of the prone condition. Additionally, your Jump distance is halved for each instance of leg injury you are suffering. This wound can be healed by the spell Regenerate. |
+|3 through 5    |3% Chance         |Permanent Eye injury |Your eye has been severely damaged. You decide the nature of the injury. It might be eternally clouded, or entirely removed and replaced with a glass eye. No matter what form this injury takes, you suffer the following penalties: You suffer a -2 penalty to your passive Perception checks, and are blinded if you have no remaining eyes. This wound can be healed by the spell Regenerate. |
+|6 through 15   |10% Chance        |Temporary Arm Injury |Your arm has suffered a substantial injury, but can recover with proper treatment. You are unable to us the injured limb to preform any common tasks, such as attacking with a two-handed weapon, holding a shield, opening a door, or casting a spell with a somatic component. This wound can be healed after 1 straight month of proper recovery treatment by someone with medical training (+5 or greater in the Medicine Skill), or as described with the spell Regenerate. If healed through non-magical means, it must be in a cast for the full duration of the recovery period. |
+|16 through 25  |10% Chance        |Temporary Leg Injury |Your leg has suffered a substantial injury, but can recover with proper treatment. You must have a cast on this wound, or suffer the effects of the prone condition. Additionally, your jump distance is halved for each instance of leg injury you are suffering. This wound can be healed after 1 straight month of proper recovery treatment by someone with medical training (+5 or greater in the Medicine Skill), or as described with the spell Regenerate. |
+|26 through 60  |35% Chance        |Cosmetic Scars       |You have developed some new large scars from your encounter, and though they don't hurt too much, they're likely to stick around for a long, long time. This wound is purely cosmetic, and can be healed by the spell Regenerate. |
+|61 through 100 |40% Chance        |Cosmetic Bruises     |You have developed some new large bruises from your encounter. They kind of sting, but should be gone after a few weeks. This wound is purely cosmetic, and will naturally heal after 1 month, or as described with the spell Regenerate. |
+
+Record your injuries, where you were wounded, and how you you got them. Even a scar has a story behind it. "How does the injury affect your character?" "How do they deal with it?" "Have they come to accept it or are they working to undo it?" You should consider questions like these and come up with some answers. Your character is likely to care about these injuries quite a bit.
+
+While there are some debilitating results on this table, they are highly statistically unlikely, and additionally much less punishing than the originally suggested effects on the Lingering Injuries table in the DMG.
+
 ## Updated Weapons Table
 
 | Weapon                 | Cost  | Damage          | Weight | Properties                                            |
