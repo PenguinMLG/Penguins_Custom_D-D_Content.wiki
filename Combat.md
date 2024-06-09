@@ -80,3 +80,5 @@ While there are some debilitating results on this table, they are highly statist
 | Crossbow, Heavy        | 50 gp | 1d10 Piercing   | 18 lb. | Ammunition (range 30/120), heavy, loading, two-handed |
 | Longbow                | 50 gp | 1d8 Piercing    | 2 lb.  | Ammunition (range 30/120), finesse, heavy, two-handed |
 | net                    | 1 gp  | –               | 3 lb.  | Finesse, special, thrown (range 5/15)                 |
+
+[Back to Gameplay](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
