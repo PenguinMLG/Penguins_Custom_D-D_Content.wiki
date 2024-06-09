@@ -30,4 +30,6 @@ Nachtpirscher's known creations amount to little more than the first species of 
 
 # Luminia, the Night Guide
 
-# L'mau, 
+# L'mau
+
+# Hoth, Stoneforge
