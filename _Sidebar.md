@@ -1,6 +1,6 @@
 * [Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki)
   * [Class Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Class-Changes)
-  * [Combat Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat)
+  * [Gameplay Changes](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Gameplay)
     * [Halting](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#halting)
     * [Doom](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Combat#doom)
     * [Regenerating Resources](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Expanded-Combat-Rules#regenerating-resources)
