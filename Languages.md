@@ -1,4 +1,4 @@
-[return to World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
+[back to world](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
 
 # Introduction
 This world has it's own set of languages and peoples that speak them. Below they are sorted into two groups. If a language has a great number of speakers, can be spoken without the assistance of magic, and has readily available teachers, then it is considered a Common Language. Otherwise, it is considered an Exotic Language.
