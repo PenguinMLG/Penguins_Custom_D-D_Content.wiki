@@ -1,4 +1,4 @@
-[Back to World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
+[Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
 
 # Introduction
 This world has it's own set of languages and peoples that speak them. Below they are sorted into two groups. If a language has a great number of speakers, can be spoken without the assistance of magic, and has readily available teachers, then it is considered a Common Language. Otherwise, it is considered an Exotic Language.
@@ -80,4 +80,4 @@ It takes three times as long to impart information when speaking _Thieves' Cant_
 
 _Zork_ lacks a written form. Additionally, a creature that speaks _Zork_ is able to be understood by anyone listening, even if the speaker and the listener do not share a language. Finally, Themr speak to each other using _Zork_ and as such have no ability to understand other languages at all.
 
-[Back to World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
+[Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
