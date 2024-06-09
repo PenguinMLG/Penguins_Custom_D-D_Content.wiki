@@ -14,4 +14,4 @@ A series of entries for each higher power exerting influence on the Shardlands.
 ## [Travel](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Travel)
 
 ## [World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
-Facets of the world, it's pantheon, and it's lands.
+The physical locations in the Shardlands. This section is not, can not, and will never be truly complete.
