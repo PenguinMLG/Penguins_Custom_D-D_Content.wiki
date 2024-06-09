@@ -1,6 +1,5 @@
-Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the blood and lost parts of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled.
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
 
-Many Wyrmians seek out permission to perform the ultimate rite of passage, The Recovery; return to their ancestral home, and retrieve discard pieces of their warring gods, so that when those pieces shape into new Wyrmians they can have their binding halos put on and be saved from forced conscription into an endless war.
 
 _Covered in shiny black feathers the color of oil, possessing a hooked beak and bright pink sclera, bearing a set of grand and terrible wings on their back, and brandishing three-fingered hands ending in talons, the Manngeier's menacing appearance causes fear in most creatures with functioning eyes. Sometimes referred to as "foul guardians" they serve as extremely effective protectors of heros and similarly important peoples._
 
@@ -30,6 +29,4 @@ _Manngeiers are born of a child's fear of the dark, and exist to torment future 
  
 **Languages.** You can speak _Geiergesprach_ and one extra language of your choice. _Geiergesprach_ does not possess a written form, but a Manngeier can learn to read and write at the same time it learns another language, if it so choses. _Geiergersparach_ is an aggressive, monotone, and grim sounding language. Many Manngeiers speak other languages in the same way.
 
-Partially scaled skin and slightly strange proportions mark the Wyrmians. A people borne of the blood and lost parts of waring gods, who now attempt to burry the hatchet, fix the broken pieces, and form functioning society with their fellow countrymen away from the senseless fighting. Each group being punished for their refusal of their gods' demands for bloodshed, they must learn to live a life that is both free, yet shackled.
-
-Many Wyrmians seek out permission to perform the ultimate rite of passage, The Recovery; return to their ancestral home, and retrieve discard pieces of their warring gods, so that when those pieces shape into new Wyrmians they can have their binding halos put on and be saved from forced conscription into an endless war.
+[Back to Lineages](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Lineages)
