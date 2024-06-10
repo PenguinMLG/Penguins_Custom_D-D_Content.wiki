@@ -3,7 +3,7 @@
 # Introduction
 This world has it's own set of languages and peoples that speak them. Below they are sorted into two groups. If a language has a great number of speakers, can be spoken without the assistance of magic, and has readily available teachers, then it is considered a Common Language. Otherwise, it is considered an Exotic Language.
 
-* A creature will almost always be pleased to be spoken to in it's mother tongue. As such it can be expected to have an easier time talking to a creature if the conversation is had in it's native language.
+It is worth noting that people will almost always be pleased to be spoken to in their mother tongue. As such it can be expected to have an easier time talking to someone if the conversation is had in their native language.
 
 # Common Languages
 
