@@ -2,10 +2,8 @@
 
 ## Northwestern Continent
 
-## Northeastern Continent
+## [Southwestern Continent](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Southwestern-Continent)
 
-## Southwestern Continent
-
-## Southeastern Continent
+## Eastern Continent
 
 [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
