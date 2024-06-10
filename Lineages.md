@@ -1,5 +1,4 @@
-[Back to World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
-
+[Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
 
 From biped birdfolk to pottery people, from walking storms to whirring constructs that think, the Shardlands is home to a diverse array of lineages, each originating from different gods and with differing beliefs. Below are entries containing details about each of the currently playable lineages. There are plans to add more, but for now, this is what is available.
 ***
@@ -40,4 +39,4 @@ _Partially scaled skin and slightly strange proportions mark the Wyrmians. A peo
 
 _Many Wyrmians seek out permission to perform the ultimate rite of passage, The Recovery; return to their ancestral home, and retrieve discard pieces of their warring gods, so that when those pieces shape into new Wyrmians they can have their binding halos put on and be saved from forced conscription into an endless war._
 
-[Back to World](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/World)
+[Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
