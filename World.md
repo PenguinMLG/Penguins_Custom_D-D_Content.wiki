@@ -1,9 +1,7 @@
 [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
 
-## Northwestern Continent
+## [Barranco Archipelagos](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Barranco-Archipelagos)
 
-## [Southwestern Continent](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Southwestern-Continent)
-
-## Eastern Continent
+## [Asfali Lands](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Asfali-Lands)
 
 [Back to Home](https://github.com/PenguinMLG/Penguins_Custom_D-D_Content/wiki/Home)
