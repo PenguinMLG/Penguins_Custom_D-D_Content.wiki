@@ -49,7 +49,7 @@ _The objectively most impressive of the Stouts, Gem Stouts possess great people 
 ## Glass
 _Considered by many to be the most fragile of the Stouts, Glass Stouts certainly fit the bill. But that's not to say that they're delicate. Glass is a natural and strong conductor of arcane energy, and thus amongst Stouts, Glass Stouts are the best protected against - and the most adept wielders of - magic. They are still prone to shattering if they take too much force from a fall, and thus have a crippling fear of heights_
 
-**Shatter-Prone.** The material out of which you were made is prone to shattering, something you hope to never experience. You are venerable damage taken from falling.
+**Shatter-Prone.** The material out of which you were made is prone to shattering, something you hope to never experience. You are vulnerable to damage taken from falling.
  
 **Magic Resistance.** You have advantage on saving throws against spells and other magical effects.
  
