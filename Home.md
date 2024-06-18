@@ -1,4 +1,4 @@
-# Welcome to Penguin's custom D&D content wiki!
+# Welcome to the Guildmarch Wiki!
 
 ## [Combat](https://github.com/KoalazMLG/Penguins_Custom_D-D_Content/wiki/Combat)
 The section for combat related changes.
